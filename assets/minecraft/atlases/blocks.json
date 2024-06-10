@@ -1,0 +1,92 @@
+{
+    "sources": [
+        {
+            "type": "directory",
+            "source": "block",
+            "prefix": "block/"
+        },
+        {
+            "type": "directory",
+            "source": "item",
+            "prefix": "item/"
+        },
+        {
+            "type": "directory",
+            "source": "misc",
+            "prefix": "misc/"
+        },
+        {
+            "type": "directory",
+            "source": "misc",
+            "prefix": "misc/"
+        },
+        {
+            "type": "directory",
+            "source": "move",
+            "prefix": "move/"
+        },
+        {
+            "type": "directory",
+            "source": "skin",
+            "prefix": "skin/"
+        },
+        {
+            "type": "directory",
+            "source": "ut",
+            "prefix": "ut/"
+        },
+        {
+            "type": "directory",
+            "source": "cua:trims",
+            "prefix": "cua:trims/"
+        },
+        {
+            "type": "directory",
+            "source": "cua:move",
+            "prefix": "cua:move/"
+        },
+        {
+            "type": "directory",
+            "source": "cua:skin",
+            "prefix": "cua:skin/"
+        },
+        {
+            "type": "directory",
+            "source": "aua:trims",
+            "prefix": "aua:trims/"
+        },
+        {
+            "type": "directory",
+            "source": "aua:move",
+            "prefix": "aua:move/"
+        },
+        {
+            "type": "directory",
+            "source": "aua:skin",
+            "prefix": "aua:skin/"
+        },
+        {
+            "type": "directory",
+            "source": "mypack:item",
+            "prefix": "mypack:item/"
+        },
+        {
+            "type": "directory",
+            "source": "mypack:move",
+            "prefix": "mypack:move/"
+        },
+        {
+            "type": "directory",
+            "source": "mypack:skin",
+            "prefix": "mypack:skin/"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:gb_bone"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:gb_eye"
+        }
+    ]
+}
