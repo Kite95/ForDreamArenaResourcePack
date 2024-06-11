@@ -225,6 +225,7 @@
 		{"predicate":{"custom_model_data":17006},"model":"aua:item/move/bone_spear"},
 		{"predicate":{"custom_model_data":17007},"model":"aua:item/move/bone_spear_inblock"},
 		{"predicate":{"custom_model_data":17008},"model":"aua:item/move/bone_pellet"},
+		{"predicate":{"custom_model_data":17009},"model":"aua:item/move/bone_hand"},
 
 		{"predicate":{"custom_model_data":99999},"model":"add_models_uphere"}
 	],

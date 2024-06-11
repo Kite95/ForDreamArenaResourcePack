@@ -3,9 +3,13 @@
 	"hlp.dt_murder_sub": "赶快杀了他们！",
 
 
+	"prj.bluebone_small.main": "蓝色小骨头",
+
+
     "chr.MurderSans.mpn": "精准骨头",
     "chr.MurderSans.mpn_Undyne": "骨头长矛",
     "chr.MurderSans.mpn_Flowey": "骨头颗粒",
+    "chr.MurderSans.mpn_Mettaton": "爆炸骨头",
 	"chr.MurderSans.dtn": "Gaster Blaster",
 
 
@@ -72,10 +76,9 @@
 	"chr.MurderSans.mp_Mettaton": "爆炸骨头",
 	"chr.MurderSans.mp1_Mettaton": "连续向前发射一根精准骨头。骨头在",
 	"chr.MurderSans.mp2_Mettaton": "命中时造成范围伤害以及击退。",
-	"chr.MurderSans.mp_Muffet": "骨头蜘蛛",
-	"chr.MurderSans.mp1_Muffet": "丢出三根精准骨头，它们会在命中敌",
-	"chr.MurderSans.mp2_Muffet": "人后留下碎片。被碎片刺伤的敌人会",
-	"chr.MurderSans.mp3_Muffet": "持续受到伤害。",
+	"chr.MurderSans.mp_Muffet": "召唤骨头",
+	"chr.MurderSans.mp1_Muffet": "扇形发射三根精准骨头，对命中的玩",
+	"chr.MurderSans.mp2_Muffet": "家造成伤害。",
 	"chr.MurderSans.mp_Toriel": "骨头魔法",
 	"chr.MurderSans.mp1_Toriel": "用双手施放精准骨头，命中的敌人会",
 	"chr.MurderSans.mp2_Toriel": "受到伤害。",
