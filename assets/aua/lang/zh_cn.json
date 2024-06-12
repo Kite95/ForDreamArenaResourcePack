@@ -3,13 +3,19 @@
 	"hlp.dt_murder_sub": "赶快杀了他们！",
 
 
-	"prj.bluebone_small.main": "蓝色小骨头",
+	"prj.small_bone.main": "小型骨头",
+	"prj.small_bone.blue": "蓝色小型骨头",
+	"prj.small_bone.orange": "橙色小型骨头",
 
 
     "chr.MurderSans.mpn": "精准骨头",
     "chr.MurderSans.mpn_Undyne": "骨头长矛",
     "chr.MurderSans.mpn_Flowey": "骨头颗粒",
     "chr.MurderSans.mpn_Mettaton": "爆炸骨头",
+    "chr.MurderSans.mpn_Asgore": "大型骨头",
+    "chr.MurderSans.mpn2_Asgore": "小型骨头",
+    "chr.MurderSans.mpn_Asriel": "GB射线",
+
 	"chr.MurderSans.dtn": "Gaster Blaster",
 
 
@@ -83,22 +89,21 @@
 	"chr.MurderSans.mp1_Toriel": "用双手施放精准骨头，命中的敌人会",
 	"chr.MurderSans.mp2_Toriel": "受到伤害。",
 	"chr.MurderSans.mp_Asgore": "骨头手掌",
-	"chr.MurderSans.mp1_Asgore": "发射一根精准骨头，它会往前飞并沿",
-	"chr.MurderSans.mp2_Asgore": "途向两旁施放小骨头。",
+	"chr.MurderSans.mp1_Asgore": "发射一根大型骨头，它会往前飞并沿",
+	"chr.MurderSans.mp2_Asgore": "途向两旁施放小型骨头。",
 	"chr.MurderSans.mp_Asriel": "骨头冲击",
-	"chr.MurderSans.mp1_Asriel": "连续发射4根小骨头并为这个武器充",
-	"chr.MurderSans.mp2_Asriel": "能。当武器完全充能时，下一个攻击",
-	"chr.MurderSans.mp3_Asriel": "会变成一道强力的能量炮。",
+	"chr.MurderSans.mp1_Asriel": "连续发射4根小型骨头并为这个武器",
+	"chr.MurderSans.mp2_Asriel": "充能。当武器完全充能时，下一个",
+	"chr.MurderSans.mp3_Asriel": "攻击会召唤一道能量炮。",
 	"chr.MurderSans.mp_Alphys": "电击骨头",
-	"chr.MurderSans.mp1_Alphys": "发射电击骨头，在命中敌人时为其叠",
+	"chr.MurderSans.mp1_Alphys": "发射精准骨头，在命中敌人时为其叠",
 	"chr.MurderSans.mp2_Alphys": "加0.5秒麻痹效果。",
 	"chr.MurderSans.mp_Napstablook": "骨如泉涌",
 	"chr.MurderSans.mp1_Napstablook": "发射两根精准骨头来攻击你的敌人。",
 	"chr.MurderSans.mp2_Napstablook": "骨头的飞行轨迹非常的诡异。",
 	"chr.MurderSans.mp_Mad Dummy": "骨头伙伴",
-	"chr.MurderSans.mp1_Mad Dummy": "向前发射小骨头，数量和魔法消耗会",
-	"chr.MurderSans.mp2_Mad Dummy": "随发射次数逐渐增多，最多发射六根",
-	"chr.MurderSans.mp3_Mad Dummy": "骨头。",
+	"chr.MurderSans.mp1_Mad Dummy": "向前发射小型骨头，数量和魔法消耗",
+	"chr.MurderSans.mp2_Mad Dummy": "随发射次数增多，最多发射六根。",
 
 
 
