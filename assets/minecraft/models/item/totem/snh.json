@@ -1,8 +1,0 @@
-{
-	"parent": "item/totem/totem_steve",
-	"credit": "Made with Blockbench",
-	"textures": {
-		"0": "skin/snh",
-		"particle": "block/soul_sand"
-	}
-}

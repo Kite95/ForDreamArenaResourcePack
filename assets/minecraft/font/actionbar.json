@@ -23,62 +23,6 @@
 		},
         {
 			"type": "bitmap",
-			"file": "hud:effects_fda.png",
-			"ascent": -43,
-			"height": 21,
-			"chars": [
-				"\uF401\uF402\uF403\uF404\uF405\uF406\uF407\uF408",
-				"\uF411\uF412\uF413\uF414\uF415\uF416\uF417\uF418",
-				"\uF421\uF422\uF423\uF424\uF425\uF426\uF427\uF428",
-				"\uF431\uF432\uF433\uF434\uF435\uF436\uF437\uF438",
-				"\uF441\uF442\uF443\uF444\uF445\uF446\uF447\uF448",
-				"\uF451\uF452\uF453\uF454\uF455\uF456\uF457\uF458"
-			]
-		},
-        {
-            "type": "bitmap",
-            "file": "hud:effects_aua.png",
-            "ascent": -43,
-            "height": 21,
-            "chars": [
-                "\uFA00\uFA01\uFA02\uFA03\uFA04\uFA05\uFA06\uFA07",
-                "\uFA08\uFA09\uFA0A\uFA0B\uFA0C\uFA0D\uFA0E\uFA0F",
-                "\uFA10\uFA11\uFA12\uFA13\uFA14\uFA15\uFA16\uFA17",
-                "\uFA18\uFA19\uFA1A\uFA1B\uFA1C\uFA1D\uFA1E\uFA1F",
-                "\uFA20\uFA21\uFA22\uFA23\uFA24\uFA25\uFA26\uFA27",
-                "\uFA28\uFA29\uFA2A\uFA2B\uFA2C\uFA2D\uFA2E\uFA2F"
-            ]
-        },
-        {
-            "type": "bitmap",
-            "file": "hud:effects_cua.png",
-            "ascent": -43,
-            "height": 21,
-            "chars": [
-                "\uFC00\uFC01\uFC02\uFC03\uFC04\uFC05\uFC06\uFC07",
-                "\uFC08\uFC09\uFC0A\uFC0B\uFC0C\uFC0D\uFC0E\uFC0F",
-                "\uFC10\uFC11\uFC12\uFC13\uFC14\uFC15\uFC16\uFC17",
-                "\uFC18\uFC19\uFC1A\uFC1B\uFC1C\uFC1D\uFC1E\uFC1F",
-                "\uFC20\uFC21\uFC22\uFC23\uFC24\uFC25\uFC26\uFC27",
-                "\uFC28\uFC29\uFC2A\uFC2B\uFC2C\uFC2D\uFC2E\uFC2F"
-            ]
-        },
-        {
-            "type": "bitmap",
-            "file": "hud:effects_mypacks.png",
-            "ascent": -43,
-            "height": 21,
-            "chars": [
-                "\uFF00\uFF01\uFF02\uFF03\uFF04\uFF05\uFF06\uFF07",
-                "\uFF10\uFF11\uFF12\uFF13\uFF14\uFF15\uFF16\uFF17",
-                "\uFF20\uFF21\uFF22\uFF23\uFF24\uFF25\uFF26\uFF27",
-                "\uFF30\uFF31\uFF32\uFF33\uFF34\uFF35\uFF36\uFF37",
-                "\uFF40\uFF41\uFF42\uFF43\uFF44\uFF45\uFF46\uFF47",
-                "\uFF50\uFF51\uFF52\uFF53\uFF54\uFF55\uFF56\uFF57"
-            ]
-        },
-        {
-			"type": "bitmap",
 			"file": "minecraft:font/dogs.png",
 			"ascent": -37,
 			"height": 27,
@@ -111,31 +55,7 @@
             "ascent": 11,
             "height": 15,
             "chars": [
-                "\uF100\uF10B"
-            ]
-        },
-        {
-            "type": "bitmap",
-            "file": "minecraft:font/pretty_stats.png",
-            "ascent": 24,
-            "height": 30,
-            "chars": [
-                "\uE20A\uE20B\uE20C\uE20D\uE20E\uE20F\uE22A\uE22B\uE22C\uE22D\uE22E\uE22F",
-                "\uE30A\uE30B\uE30C\uE30D\uE30E\uE30F\uE32A\uE32B\uE32C\uE32D\uE32E\uE32F",
-                "\uE40A\uE40B\uE40C\uE40D\uE40E\uE40F\uE42A\uE42B\uE42C\uE42D\uE42E\uE42F",
-                "\uE50A\uE50B\uE50C\uE50D\uE50E\uE50F\uE52A\uE52B\uE52C\uE52D\uE52E\uE52F"
-            ]
-        },
-        {
-            "type": "bitmap",
-            "file": "minecraft:font/pretty_stats_special.png",
-            "ascent": 24,
-            "height": 30,
-            "chars": [
-                "\uE23A\uE23B\uE23C\uE23D\uE23E\uE23F\uE24A\uE24B\uE24C\uE24D\uE24E\uE24F",
-                "\uE33A\uE33B\uE33C\uE33D\uE33E\uE33F\uE34A\uE34B\uE34C\uE34D\uE34E\uE34F",
-                "\uE43A\uE43B\uE43C\uE43D\uE43E\uE43F\uE44A\uE44B\uE44C\uE44D\uE44E\uE44F",
-                "\uE53A\uE53B\uE53C\uE53D\uE53E\uE53F\uE54A\uE54B\uE54C\uE54D\uE54E\uE54F"
+                "\uF100"
             ]
         },
         {
@@ -1018,15 +938,6 @@
             "height": 32767,
             "chars": [
                 "\uF830"
-            ]
-        },
-        {
-            "type": "bitmap",
-            "file": "space:font/space_split.png",
-            "ascent": -1,
-            "height": 0,
-            "chars": [
-                "\uF840"
             ]
         }
     ]

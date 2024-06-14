@@ -1,8 +1,0 @@
-{
-	"parent": "item/totem/totem_alex",
-	"credit": "Made with Blockbench",
-	"textures": {
-		"0": "skin/rancon",
-		"particle": "block/soul_sand"
-	}
-}
