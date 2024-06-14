@@ -1,0 +1,15 @@
+{
+	"parent":"item/generated",
+	"textures":{"layer0":"item/firework_star"},
+	"overrides":
+	[
+		{"predicate":{"custom_model_data":1},"model":"item/custom/construction_barrier"},
+		{"predicate":{"custom_model_data":2},"model":"item/custom/plank_pile_1"},
+		{"predicate":{"custom_model_data":3},"model":"item/custom/plank_pile_2"}
+	],
+	"display": {
+		"ground": {
+			"scale": [0, 0, 0]
+		}
+	}
+}

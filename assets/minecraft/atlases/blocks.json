@@ -36,6 +36,11 @@
             "prefix": "ut/"
         },
         {
+            "type": "directory",
+            "source": "custom",
+            "prefix": "custom/"
+        },
+        {
             "type": "single",
             "resource": "minecraft:gb_bone"
         },
