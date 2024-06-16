@@ -119,7 +119,10 @@
 		{"predicate":{"custom_model_data":1017},"model":"item/cannedsoul7"},
 		{"predicate":{"custom_model_data":1018},"model":"item/cannedsoul8"},
 		{"predicate":{"custom_model_data":9043},"model":"item/sea_pickle"},
-		{"predicate":{"custom_model_data":9257},"model":"item/metta_soul_hand_buffed"}
+		{"predicate":{"custom_model_data":9257},"model":"item/metta_soul_hand_buffed"},
+
+		{"predicate":{"custom_model_data":42001},"model":"fda:item/misha_mop"},
+		{"predicate":{"custom_model_data":42002},"model":"fda:item/misha_clock"}
 	],
 	"display": {
 		"ground": {

@@ -36,6 +36,8 @@
 	{"predicate":{"custom_model_data":30},"model":"item/head/napstablook"},
 	{"predicate":{"custom_model_data":31},"model":"item/head/maddummy"},
 	{"predicate":{"custom_model_data":32},"model":"item/head/mettatonex"},
-	{"predicate":{"custom_model_data":103},"model":"item/head/undyne_armor"}
+	{"predicate":{"custom_model_data":103},"model":"item/head/undyne_armor"},
+
+	{"predicate":{"custom_model_data":42000},"model":"fda:item/head/misha"}
   ]
 }

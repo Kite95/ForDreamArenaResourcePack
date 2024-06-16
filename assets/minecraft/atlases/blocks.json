@@ -41,6 +41,16 @@
             "prefix": "custom/"
         },
         {
+            "type": "directory",
+            "source": "fda:move",
+            "prefix": "fda:move/"
+        },
+        {
+            "type": "directory",
+            "source": "fda:skin",
+            "prefix": "fda:skin/"
+        },
+        {
             "type": "single",
             "resource": "minecraft:gb_bone"
         },
