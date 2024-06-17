@@ -122,7 +122,22 @@
 		{"predicate":{"custom_model_data":9257},"model":"item/metta_soul_hand_buffed"},
 
 		{"predicate":{"custom_model_data":42001},"model":"fda:item/misha_mop"},
-		{"predicate":{"custom_model_data":42002},"model":"fda:item/misha_clock"}
+		{"predicate":{"custom_model_data":42002},"model":"fda:item/misha_clock"},
+		{"predicate":{"custom_model_data":42003},"model":"fda:item/misha_cart_0"},
+		{"predicate":{"custom_model_data":42004},"model":"fda:item/misha_cart_1"},
+		{"predicate":{"custom_model_data":42005},"model":"fda:item/misha_cart_2"},
+		{"predicate":{"custom_model_data":42006},"model":"fda:item/misha_cart_3"},
+		{"predicate":{"custom_model_data":42007},"model":"fda:item/misha_cart_4"},
+		{"predicate":{"custom_model_data":42008},"model":"fda:item/misha_cart_5"},
+		{"predicate":{"custom_model_data":42009},"model":"fda:item/misha_cart_6"},
+		{"predicate":{"custom_model_data":42010},"model":"fda:item/misha_cart_7"},
+		{"predicate":{"custom_model_data":42011},"model":"fda:item/misha_suitcase_0"},
+		{"predicate":{"custom_model_data":42012},"model":"fda:item/misha_suitcase_1"},
+		{"predicate":{"custom_model_data":42013},"model":"fda:item/misha_suitcase_2"},
+		{"predicate":{"custom_model_data":42014},"model":"fda:item/misha_suitcase_3"},
+		{"predicate":{"custom_model_data":42015},"model":"fda:item/misha_suitcase_4"},
+		{"predicate":{"custom_model_data":42015},"model":"fda:item/misha_suitcase_4"},
+		{"predicate":{"custom_model_data":42016},"model":"fda:item/misha_clock_display"}
 	],
 	"display": {
 		"ground": {
