@@ -1921,6 +1921,7 @@
 	"lobby.ab0": "\uF80A\uF804你現在是旁觀者！\uF80A\uF804",
 	"lobby.ab1": "\uF80B\uF809\uF808\uF801用你的靈魂右鍵點擊Flowey進入教學模式！\uF80B\uF809\uF808",
 	"lobby.ab2": "\uF80B\uF808使用你的靈魂和大廳中的內容互動！\uF80B\uF808",
+	"lobby.start": "%1$d 開始了遊戲！",
 
 	"effect.minecraft.speed": "閃避",
 	"effect.minecraft.slowness": "緩速",

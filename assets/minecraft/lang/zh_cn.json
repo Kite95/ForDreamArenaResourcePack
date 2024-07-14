@@ -1921,6 +1921,7 @@
 	"lobby.ab0": "\uF80A\uF804你现在是旁观者！\uF80A\uF804",
 	"lobby.ab1": "\uF80B\uF809\uF808\uF801用你的灵魂右键点击Flowey进入教学模式！\uF80B\uF809\uF808",
 	"lobby.ab2": "\uF80B\uF808使用你的灵魂和大厅中的内容互动！\uF80B\uF808",
+	"lobby.start": "%1$d 开始了游戏！",
 
 	"effect.minecraft.speed": "闪避",
 	"effect.minecraft.slowness": "缓慢",
