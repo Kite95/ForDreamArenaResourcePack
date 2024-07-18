@@ -8,7 +8,9 @@
 		{"predicate":{"custom_model_data":3},"model":"item/custom/pebbles_3"},
 		{"predicate":{"custom_model_data":4},"model":"item/custom/frame_loris"},
 		{"predicate":{"custom_model_data":5},"model":"item/custom/frame_kite"},
-		{"predicate":{"custom_model_data":6},"model":"item/custom/frame_neb"}
+		{"predicate":{"custom_model_data":6},"model":"item/custom/frame_neb"},
+		{"predicate":{"custom_model_data":7},"model":"item/custom/large_stanchion"},
+		{"predicate":{"custom_model_data":8},"model":"item/custom/small_stanchion"}
 	],
 	"display": {
 		"ground": {
