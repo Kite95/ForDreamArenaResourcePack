@@ -10,7 +10,10 @@
 		{"predicate":{"custom_model_data":5},"model":"item/custom/frame_kite"},
 		{"predicate":{"custom_model_data":6},"model":"item/custom/frame_neb"},
 		{"predicate":{"custom_model_data":7},"model":"item/custom/large_stanchion"},
-		{"predicate":{"custom_model_data":8},"model":"item/custom/small_stanchion"}
+		{"predicate":{"custom_model_data":8},"model":"item/custom/small_stanchion"},
+		{"predicate":{"custom_model_data":9},"model":"item/custom/flower_bouquet"},
+		{"predicate":{"custom_model_data":10},"model":"item/custom/potted_plant"}
+	
 	],
 	"display": {
 		"ground": {
