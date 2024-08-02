@@ -335,6 +335,7 @@
 	"las.map.undynehouse": "Undyne's House",
 	"las.map.core": "Core",
 	"las.map.mttstage": "Mettaton's Stage",
+	"las.map.thereverie": "The Reverie",
 	"las.map.t.waterfall": "Quiet Waters",
 	"las.map.t.hotland": "Lava Islands",
 	"las.map.t.snowdin": "Snowdin Forest",
@@ -351,7 +352,7 @@
 	"cht.vid.abyss": "落入了深淵",
 	"cht.vid.core": "掉進了核心",
 	"cht.vid.stage": "掉出了舞台",
-	"cht.vid.hotel": "請離了酒店",
+	"cht.vid.hotel": "被請離了酒店",
 	"cht.vid.impossible": "輕易地做到了無法做到的事情",
 
 	"cht.vid.end": "掉進了虛空",

@@ -335,13 +335,13 @@
 	"las.map.undynehouse": "Undyne's House",
 	"las.map.core": "Core",
 	"las.map.mttstage": "Mettaton's Stage",
+	"las.map.thereverie": "The Reverie",
 	"las.map.t.waterfall": "Quiet Waters",
 	"las.map.t.hotland": "Lava Islands",
 	"las.map.t.snowdin": "Snowdin Forest",
 	"las.map.t.garden": "Flowey's Garden",
 	"las.map.t.corridor": "Last Corridor",
 	"las.map.t.trash": "Garbage Dump",
-	"las.map.s.ruins": "Ruins Siege",
 
 	"cht.vid": "掉出了竞技场",
 	"cht.vid.of": "落入了无尽的虚空",
@@ -351,7 +351,7 @@
 	"cht.vid.abyss": "落入了深渊",
 	"cht.vid.core": "掉进了核心",
 	"cht.vid.stage": "掉出了舞台",
-	"cht.vid.hotel": "请离了酒店",
+	"cht.vid.hotel": "被请离了酒店",
 	"cht.vid.impossible": "轻易地做到了无法做到的事情",
 
 	"cht.vid.end": "掉进了虚空",
