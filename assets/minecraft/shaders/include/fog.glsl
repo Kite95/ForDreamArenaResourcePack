@@ -45,3 +45,15 @@ float fog_distance(vec3 pos, int shape) {
         return max(distXZ, distY);
     }
 }
+
+bool check_float(float detection, float target) {
+	
+	float targetLess = target - 0.01;
+	float targetMore = target + 0.01;
+	return (detection > targetLess && detection < targetMore);
+	
+}
+
+bool check_rgb(vec3 detection,vec3 target){
+    return check_float(detection.r,target.r) && check_float(detection.g,target.g) && check_float(detection.b,target.b);
+}

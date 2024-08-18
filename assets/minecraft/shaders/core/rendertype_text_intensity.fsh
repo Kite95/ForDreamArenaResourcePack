@@ -11,14 +11,23 @@ uniform vec4 FogColor;
 
 in float vertexDistance;
 in vec4 vertexColor;
+in vec4 vertexColor0;
 in vec2 texCoord0;
 
 out vec4 fragColor;
 
 void main() {
     vec4 color = texture(Sampler0, texCoord0).rrrr * vertexColor * ColorModulator;
+
     if (color.a < 0.1) {
         discard;
     }
+
+    if(check_rgb(vertexColor.rgb, vec3(0.0, 0.0, 168.0) / 255.0)){//dark_blue
+        color = texture(Sampler0, texCoord0).rrrr * vec4(89.0, 83.0, 147.0, 255.0)/255.0 * vertexColor0 * ColorModulator;
+    }else if(check_rgb(vertexColor.rgb, vec3(0.0, 168.0, 168.0) / 255.0)){//dark_aqua
+        color = texture(Sampler0, texCoord0).rrrr * vec4(123.0, 166.0, 251.0, 255.0)/255.0 * vertexColor0 * ColorModulator;
+    }
+
     fragColor = linear_fog(color, vertexDistance, FogStart, FogEnd, FogColor);
 }
