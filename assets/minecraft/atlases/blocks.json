@@ -2,23 +2,8 @@
     "sources": [
         {
             "type": "directory",
-            "source": "block",
-            "prefix": "block/"
-        },
-        {
-            "type": "directory",
-            "source": "item",
-            "prefix": "item/"
-        },
-        {
-            "type": "directory",
-            "source": "misc",
-            "prefix": "misc/"
-        },
-        {
-            "type": "directory",
-            "source": "misc",
-            "prefix": "misc/"
+            "source": "custom",
+            "prefix": "custom/"
         },
         {
             "type": "directory",
@@ -37,11 +22,6 @@
         },
         {
             "type": "directory",
-            "source": "custom",
-            "prefix": "custom/"
-        },
-        {
-            "type": "directory",
             "source": "fda:move",
             "prefix": "fda:move/"
         },
@@ -49,6 +29,118 @@
             "type": "directory",
             "source": "fda:skin",
             "prefix": "fda:skin/"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/flat1"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/flat10"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/flat11"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/flat2"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/flat3"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/flat4"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/flat5"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/flat6"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/flat7"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/flat8"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/flat9"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/layer0"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/layer1"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/layer10"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/layer2"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/layer21"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/layer22"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/layer23"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/mainhand"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/offhand"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/layer3"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/layer4"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/layer5"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/layer6"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/layer7"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/layer8"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/layer9"
+        },
+        {
+            "type": "single",
+            "resource": "minecraft:misc/mystery_skin"
         },
         {
             "type": "single",

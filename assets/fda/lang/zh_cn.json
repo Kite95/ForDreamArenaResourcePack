@@ -21,5 +21,37 @@
 	"chr.misha.dt2": "行李丢出。被行李命中的敌人",
 	"chr.misha.dt3": "会获得3层的冰冻负面效果。",
 	"chr.misha.mwn": "拖把",
-	"chr.misha.dtn": "行李"
+	"chr.misha.dtn": "行李",
+
+	"adv.chr.misha.lv5": "酒店新星",
+	"adv.chr.misha.lv5.unlock": "奖励：The Reverie（乱斗竞技场）",
+	"adv.chr.misha.lv20": "银河冒险家",
+	"adv.chr.misha.secret": "传冲",
+	"adv.chr.misha.secret.lore": "在短时间内，冻结三位敌人",
+
+
+	"chr.loris": "洛白",
+    "chr.loris.type": "梦之旅者",
+    "chr.loris.lore1": "在虚无与幻想之中徘徊的旅人。",
+    "loris.passive": "畸幻",
+    "chr.loris.passive1": "敌人的意志力越低，洛白对其",
+    "chr.loris.passive2": "造成的伤害越高。",
+    "chr.loris.mp": "星火",
+    "chr.loris.mp1": "先后发射出三枚星火攻击敌人。",
+    "chr.loris.ch": "梦轨",
+    "chr.loris.ch1": "在身边生成三颗星星，环绕一段",
+    "chr.loris.ch2": "时间后飞出。被星星击中的敌人",
+    "chr.loris.ch3": "降低意志力。",
+    "chr.loris.dt": "星梦斩",
+    "chr.loris.dt1": "拔出唐刀，对敌人造成大量伤害",
+    "chr.loris.dt2": "的同时击退，并落下星雷来降低",
+    "chr.loris.dt3": "周围敌人的意志力。",
+    "chr.loris.mpn": "星火",
+    "chr.loris.cdn": "梦尘",
+    "chr.loris.dtn": "唐刀",
+
+	"adv.chr.loris.lv5": "迷惘的人类",
+	"adv.chr.loris.lv20": "幻想色彩",
+	"adv.chr.loris.secret": "旅途与旅者",
+	"adv.chr.loris.secret.lore": "游玩全部竞技场地图"
 }

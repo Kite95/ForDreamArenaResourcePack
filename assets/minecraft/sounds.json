@@ -77,5 +77,17 @@
 	},
 	"item.armor.equip_elytra": {
 	"replace": true
+	},
+	"entity.husk.hurt":{
+	"replace": true
+	},
+	"entity.husk.death":{
+	"replace": true
+	},
+	"entity.husk.step":{
+	"replace": true
+	},
+	"entity.husk.ambient":{
+	"replace": true
 	}
 }

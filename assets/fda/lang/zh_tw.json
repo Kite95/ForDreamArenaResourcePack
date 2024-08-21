@@ -5,7 +5,7 @@
 	"chr.misha.lore2": "夢想成為一名和爺爺一樣的銀河冒險家。",
 	"chr.misha.lore3": "他擅長清理酒店中的臟東西，遇到麻煩",
 	"chr.misha.lore4": "的客人時，會禮貌的將其請離酒店",
-	"misha.passive":"傳沖",
+	"misha.passive":"頒冰",
 	"chr.misha.passive1": "被你的攻擊命中的敵人會獲得",
 	"chr.misha.passive2": "1級的冰凍負面效果。如果冰",
 	"chr.misha.passive3": "凍效果的等級達到9，目標將",
@@ -21,5 +21,37 @@
 	"chr.misha.dt2": "行李丟出。被行李命中的敵人",
 	"chr.misha.dt3": "會獲得3層的冰凍負面效果。",
 	"chr.misha.mwn": "拖把",
-	"chr.misha.dtn": "行李"
+	"chr.misha.dtn": "行李",
+
+	"adv.chr.misha.lv5": "酒店新星",
+	"adv.chr.misha.lv5.unlock": "獎勵：The Reverie（亂鬥競技場）",
+	"adv.chr.misha.lv20": "銀河冒險家",
+	"adv.chr.misha.secret": "傳沖",
+	"adv.chr.misha.secret.lore": "在短時間內，凍結三位敵人",
+
+
+	"chr.loris": "洛白",
+    "chr.loris.type": "夢之旅者",
+    "chr.loris.lore1": "在虛無與幻想之中徘徊的旅人。",
+    "loris.passive": "畸幻",
+    "chr.loris.passive1": "敵人的意誌力越低，洛白對其",
+    "chr.loris.passive2": "造成的傷害越高。",
+    "chr.loris.mp": "星火",
+    "chr.loris.mp1": "先後發射出三枚星火攻擊敵人。",
+    "chr.loris.ch": "夢軌",
+    "chr.loris.ch1": "在身邊生成三顆星星，環繞一段",
+    "chr.loris.ch2": "時間後飛出。被星星擊中的敵人",
+    "chr.loris.ch3": "降低意誌力。",
+    "chr.loris.dt": "星夢斬",
+    "chr.loris.dt1": "拔出唐刀，對敵人造成大量傷害",
+    "chr.loris.dt2": "的同時擊退，並落下星雷來降低",
+    "chr.loris.dt3": "周圍敵人的意誌力。",
+    "chr.loris.mpn": "星火",
+    "chr.loris.cdn": "夢塵",
+    "chr.loris.dtn": "唐刀",
+
+	"adv.chr.loris.lv5": "迷惘的人類",
+	"adv.chr.loris.lv20": "幻想色彩",
+	"adv.chr.loris.secret": "旅途與旅者",
+	"adv.chr.loris.secret.lore": "遊玩全部競技場地圖"
 }

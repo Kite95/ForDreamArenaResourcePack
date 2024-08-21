@@ -16,9 +16,11 @@ in vec2 texCoord0;
 
 out vec4 fragColor;
 
+#define isShadow(a) a.r == 0.243194796 && a.g == 0.242237327 && a.b == 0.240322410
+
 void main() {
     vec4 color = texture(Sampler0, texCoord0) * vertexColor * vertexColor0 * ColorModulator;
-    if (color.a < 0.1) {
+    if(color.a < 0.01){
         discard;
     }
 
@@ -29,4 +31,6 @@ void main() {
     }
 
     fragColor = linear_fog(color, vertexDistance, FogStart, FogEnd, FogColor);
+    
+    if(isShadow(fragColor)) discard;
 }
