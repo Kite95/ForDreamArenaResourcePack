@@ -89,5 +89,32 @@
 	},
 	"entity.husk.ambient":{
 	"replace": true
+	},
+	"entity.slime.attack":{
+		"replace": true
+	},
+	"entity.slime.death":{
+		"replace": true
+	},
+	"entity.slime.death_small":{
+		"replace": true
+	},
+	"entity.slime.hurt":{
+		"replace": true
+	},
+	"entity.slime.hurt_small":{
+		"replace": true
+	},
+	"entity.slime.jump":{
+		"replace": true
+	},
+	"entity.slime.jump_small":{
+		"replace": true
+	},
+	"entity.slime.squish":{
+		"replace": true
+	},
+	"entity.slime.squish_small":{
+		"replace": true
 	}
 }

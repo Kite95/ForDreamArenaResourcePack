@@ -187,20 +187,20 @@
 		"firstperson_righthand": {
 			"rotation": [0, -2, 0],
 			"translation": [4.25, 0, -1.75],
-			"scale": [0.28, 0.28, 0.28]
+			"scale": [0.6, 0.6, 0.6]
 		},
 		"firstperson_lefthand": {
 			"rotation": [0, -2, 0],
 			"translation": [4.25, 0, -1.75],
-			"scale": [0.28, 0.28, 0.28]
+			"scale": [0.6, 0.6, 0.6]
 		},
 		"ground": {
-			"translation": [0, 5.5, 0],
-			"scale": [0.24, 0.24, 0.24]
+			"translation": [0, 3.5, 0],
+			"scale": [0.6, 0.6, 0.6]
 		},
 		"gui": {
 			"rotation": [30, -45, 0],
-			"translation": [0, -1.5, 0],
+			"translation": [0.25, -1.5, 0],
 			"scale": [0.46, 0.46, 0.46]
 		},
 		"head": {
@@ -208,9 +208,8 @@
 			"scale": [2, 2, 2]
 		},
 		"fixed": {
-			"rotation": [90, 0, 0],
-			"translation": [0, 0, -10],
-			"scale": [2, 2, 2]
+			"translation": [0, -2.75, 0],
+			"scale": [0.6, 0.6, 0.6]
 		}
 	}
 }

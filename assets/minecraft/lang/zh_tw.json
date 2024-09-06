@@ -251,6 +251,7 @@
 	"las.ft.map1": "§e§l建築者:§r",
 	"las.ft.map2": "§e§l推薦遊玩人數:§r",
 	"las.ft.map3": "§e§l當前遊戲模式:§r",
+	"las.ft.map4": "§e§l特別感謝:§r",
 	"las.map.count": "%d - %d 名玩家",
 	"las.map.counts": "%d 名玩家",
 	"las.map.count2t": "%1$d VS %1$d",
@@ -259,6 +260,7 @@
 
 	"las.map.locked": "鎖定的地圖",
 	"las.map.what": "???",
+	"las.map.0": "",
 
 	"las.gamemode.0": "測試模式",
 	"las.gamemode.1": "生存模式",
@@ -881,6 +883,7 @@
 	"sts.stunned": "眩暈",
 	"sts.shocked": "麻痺",
 	"sts.sadness": "悲傷",
+	"sts.fear": "恐懼",
 	"sts.frozen": "凍結",
 	"sts.excl": "！",
 	"sts.nomercy": "No Mercy.",

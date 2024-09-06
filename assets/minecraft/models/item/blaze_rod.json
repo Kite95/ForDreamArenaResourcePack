@@ -255,5 +255,10 @@
 		"fixed": {
 			"translation": [0, 2, 0]
 		}
-	}
+	},
+	"overrides":
+	[
+		{"predicate":{"custom_model_data":1},"model":"item/blaze_rod1"},
+		{"predicate":{"custom_model_data":2},"model":"item/blaze_rod2"}
+	]
 }

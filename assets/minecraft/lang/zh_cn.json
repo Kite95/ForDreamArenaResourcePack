@@ -251,6 +251,7 @@
 	"las.ft.map1": "§e§l建筑者:§r",
 	"las.ft.map2": "§e§l推荐游玩人数:§r",
 	"las.ft.map3": "§e§l游戏模式:§r",
+	"las.ft.map4": "§e§l特别感谢:§r",
 	"las.map.count": "%d - %d名玩家",
 	"las.map.counts": "%d名玩家",
 	"las.map.count2t": "%1$d VS %1$d",
@@ -259,6 +260,7 @@
 
 	"las.map.locked": "锁定的地图",
 	"las.map.what": "???",
+	"las.map.0": "",
 
 	"las.gamemode.0": "测试模式",
 	"las.gamemode.1": "生存模式",
@@ -351,7 +353,7 @@
 	"cht.vid.abyss": "落入了深渊",
 	"cht.vid.core": "掉进了核心",
 	"cht.vid.stage": "掉出了舞台",
-	"cht.vid.hotel": "被请离了酒店",
+	"cht.vid.reverie": "被请离了酒店",
 	"cht.vid.impossible": "轻易地做到了无法做到的事情",
 
 	"cht.vid.end": "掉进了虚空",
@@ -880,6 +882,7 @@
 	"sts.stunned": "眩晕",
 	"sts.shocked": "麻痹",
 	"sts.sadness": "悲伤",
+	"sts.fear": "恐惧",
 	"sts.frozen": "冻结",
 	"sts.excl": "！",
 	"sts.nomercy": "No Mercy.",
@@ -1970,8 +1973,10 @@
 
 	"adv.other": "其他进度",
 	"adv.other.lore": "",
-	"adv.chr": "角色进度",
+	"adv.chr": "UTA角色进度",
 	"adv.chr.lore": "",
+	"adv.fdachr": "FDA角色进度",
+	"adv.fdachr.lore": "",
 
 	"adv.chr.play1": "",
 	"adv.chr.lv5": "使用%d达到LV5",

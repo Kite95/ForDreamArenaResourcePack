@@ -135,6 +135,7 @@
 		{"predicate":{"custom_model_data":40001},"model":"fda:item/loris_fireball"},
 		{"predicate":{"custom_model_data":40002},"model":"fda:item/loris_star"},
 		{"predicate":{"custom_model_data":40003},"model":"fda:item/loris_knife"},
+		{"predicate":{"custom_model_data":40004},"model":"fda:item/loris_knife_x"},
 
 		{"predicate":{"custom_model_data":42001},"model":"fda:item/misha_mop"},
 		{"predicate":{"custom_model_data":42002},"model":"fda:item/misha_clock"},

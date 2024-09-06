@@ -20,7 +20,7 @@ void main() {
     fragColor = vec4(ColorModulator.rgb * vertexColor.rgb, ColorModulator.a);
 
     if(check_rgb(vertexColor.rgb, vec3(0.0, 0.0, 168.0) / 255.0)){//dark_blue
-        fragColor = vec4(ColorModulator.rgb * vec3(89.0, 83.0, 147.0)/255.0, ColorModulator.a);
+        fragColor = vec4(ColorModulator.rgb * vec3(113.0, 105.0, 190.0)/255.0, ColorModulator.a);
     }else if(check_rgb(vertexColor.rgb, vec3(0.0, 168.0, 168.0) / 255.0)){//dark_aqua
         fragColor = vec4(ColorModulator.rgb * vec3(123.0, 166.0, 251.0)/255.0, ColorModulator.a);
     }
