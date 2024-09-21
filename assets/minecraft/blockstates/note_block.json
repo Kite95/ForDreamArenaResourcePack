@@ -1,0 +1,7 @@
+{
+    "variants": {
+      "instrument=banjo,note=0,powered=false": {
+        "model": "minecraft:block/spruce_planks_carved"
+      }
+    }
+  }
