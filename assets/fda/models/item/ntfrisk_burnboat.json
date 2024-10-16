@@ -2,8 +2,8 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [32, 32],
 	"textures": {
-		"0": "fda:move/numberfrisk_burnboat",
-		"particle": "fda:move/numberfrisk_burnboat"
+		"0": "fda:move/ntfrisk_burnboat",
+		"particle": "fda:move/ntfrisk_burnboat"
 	},
 	"elements": [
 		{

@@ -1,6 +1,6 @@
 {
 	"chr.misha": "米沙",
-	"chr.misha.type": "星穹鐵道",
+	"chr.misha.type": "憶域迷因",
 	"chr.misha.lore1": "米沙是一位乖巧懂事的白日夢酒店門童，",
 	"chr.misha.lore2": "夢想成為一名和爺爺一樣的銀河冒險家。",
 	"chr.misha.lore3": "他擅長清理酒店中的臟東西，遇到麻煩",
@@ -20,6 +20,7 @@
 	"chr.misha.dt1": "推著行李車向前沖撞，隨後將",
 	"chr.misha.dt2": "行李丟出。被行李命中的敵人",
 	"chr.misha.dt3": "會獲得3層的冰凍負面效果。",
+
 	"chr.misha.mwn": "拖把",
 	"chr.misha.dtn": "行李",
 
@@ -27,7 +28,7 @@
 	"adv.chr.misha.lv5.unlock": "獎勵：The Reverie（亂鬥競技場）",
 	"adv.chr.misha.lv20": "銀河冒險家",
 	"adv.chr.misha.secret": "傳沖",
-	"adv.chr.misha.secret.lore": "在短時間內，凍結三位敵人",
+	"adv.chr.misha.secret.lore": "在短時間內，凍結兩位敵人",
 
 
 	"chr.loris": "洛白",
@@ -56,5 +57,46 @@
 	"adv.chr.loris.lv5": "迷惘的人類",
 	"adv.chr.loris.lv20": "幻想色彩",
 	"adv.chr.loris.secret": "旅途與旅者",
-	"adv.chr.loris.secret.lore": "遊玩每一個競技場地圖"
+	"adv.chr.loris.secret.lore": "遊玩每一個競技場地圖",
+
+	
+	"chr.ntfrisk": "Number！Frisk",
+	"chr.ntfrisk.type": "人類",
+	"chr.ntfrisk.lore1": "受奇怪信件之托前往地底世界探險的",
+	"chr.ntfrisk.lore2": "人類，極富生存經驗的ta可以任何環",
+	"chr.ntfrisk.lore3": "境之下都能武裝自己，並籍此摧毀敵",
+	"chr.ntfrisk.lore4": "人的意誌力，擊垮敵人。",
+	"ntfrisk.passive":"冒險精神",
+	"chr.ntfrisk.passive1": "Frisk會獲得一個藏寶圖第四技能。",
+	"chr.ntfrisk.passive2": "若目標敵人意誌力小於40%，則",
+	"chr.ntfrisk.passive3": "傷害類型轉為意誌力；若目標敵",
+	"chr.ntfrisk.passive4": "人血量小於6，意誌力轉為傷害。",
+	"chr.ntfrisk.mw": "木劍",
+	"chr.ntfrisk.mw1": "不知道從哪拔出來的木劍，",
+	"chr.ntfrisk.mw2": "Frisk最喜歡的武器。",
+	"chr.ntfrisk.ch": "破釜成舟",
+	"chr.ntfrisk.ch1": "消耗自身十二點意誌力，獲得短暫移速加",
+	"chr.ntfrisk.ch2": "成，並在接下來的一段時間內將敵人的攻",
+	"chr.ntfrisk.ch3": "擊轉化為血量恢復與決心回復。",
+	"chr.ntfrisk.dt": "X斬擊",
+	"chr.ntfrisk.dt1": "集中精神向前沖刺。若命中目標",
+	"chr.ntfrisk.dt2": "則在短時間內使出兩次斬擊降低",
+	"chr.ntfrisk.dt3": "該敵人的意誌力。",
+	"chr.ntfrisk.sp": "冒險地圖",
+    "chr.ntfrisk.sp1": "在場景中生成一個藏寶點，Frisk會獲得",
+    "chr.ntfrisk.sp2": "引路指南針。需要在藏寶點上占領1秒鐘，",
+    "chr.ntfrisk.sp3": "成功占領會在5秒內獲得移速和傷害加成。",
+	"chr.ntfrisk.sp4": "本人占領時意誌力將額外增加20%。",
+	"chr.ntfrisk.spx": "引路指南針",
+	"chr.ntfrisk.spx1": "內部含有一顆小型的靈魂，它會",
+	"chr.ntfrisk.spx2": "指向藏寶點。",
+
+	"chr.ntfrisk.mpn": "木劍",
+	"chr.ntfrisk.dtn": "X斬擊",
+
+	"adv.chr.ntfrisk.lv5": "毛頭小子",
+	"adv.chr.ntfrisk.lv20": "孩子王",
+	"adv.chr.ntfrisk.secret": "探險活寶",
+	"adv.chr.ntfrisk.secret.lore": "在一條命裏面占領三個藏寶點。"
+
 }

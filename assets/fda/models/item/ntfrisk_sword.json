@@ -2,8 +2,8 @@
 	"credit": "Made with Blockbench",
 	"texture_size": [32, 32],
 	"textures": {
-		"0": "fda:move/numberfrisk_sword_shine",
-		"particle": "fda:move/numberfrisk_sword_shine"
+		"0": "fda:move/ntfrisk_sword",
+		"particle": "fda:move/ntfrisk_sword"
 	},
 	"elements": [
 		{
@@ -69,15 +69,6 @@
 				"west": {"uv": [3.5, 5.5, 4, 6], "texture": "#0"},
 				"up": {"uv": [3.5, 5.5, 3, 5], "texture": "#0"},
 				"down": {"uv": [4, 5, 3.5, 5.5], "texture": "#0"}
-			}
-		},
-		{
-			"from": [8, 23.5, 7.5],
-			"to": [8, 28.5, 12.5],
-			"rotation": {"angle": -22.5, "axis": "x", "origin": [8.5, 26, 10]},
-			"faces": {
-				"east": {"uv": [12.5, 4.5, 16, 8], "texture": "#0"},
-				"west": {"uv": [12.5, 4.5, 16, 8], "texture": "#0"}
 			}
 		}
 	],

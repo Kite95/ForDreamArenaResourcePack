@@ -1,7 +1,7 @@
 {
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "fda:skin/numberfrisk",
+		"0": "fda:skin/ntfrisk",
 		"particle": "block/soul_sand"
 	},
 	"elements": [

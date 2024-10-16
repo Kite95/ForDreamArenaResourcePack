@@ -137,12 +137,12 @@
 		{"predicate":{"custom_model_data":40003},"model":"fda:item/loris_knife"},
 		{"predicate":{"custom_model_data":40004},"model":"fda:item/loris_knife_x"},
 
-		{"predicate":{"custom_model_data":42001},"model":"fda:item/numberfrisk_sword"},
-		{"predicate":{"custom_model_data":42002},"model":"fda:item/numberfrisk_sword_shine"},
-		{"predicate":{"custom_model_data":42003},"model":"fda:item/numberfrisk_burnboat"},
-		{"predicate":{"custom_model_data":42004},"model":"fda:item/numberfrisk_sword_xslash"},
-		{"predicate":{"custom_model_data":42005},"model":"fda:item/numberfrisk_map"},
-		{"predicate":{"custom_model_data":42006},"model":"fda:item/numberfrisk_mark"},
+		{"predicate":{"custom_model_data":42001},"model":"fda:item/ntfrisk_sword"},
+		{"predicate":{"custom_model_data":42002},"model":"fda:item/ntfrisk_sword_shine"},
+		{"predicate":{"custom_model_data":42003},"model":"fda:item/ntfrisk_burnboat"},
+		{"predicate":{"custom_model_data":42004},"model":"fda:item/ntfrisk_sword_xslash"},
+		{"predicate":{"custom_model_data":42005},"model":"fda:item/ntfrisk_map"},
+		{"predicate":{"custom_model_data":42006},"model":"fda:item/ntfrisk_mark"},
 
 		{"predicate":{"custom_model_data":48001},"model":"fda:item/misha_mop"},
 		{"predicate":{"custom_model_data":48002},"model":"fda:item/misha_clock"},

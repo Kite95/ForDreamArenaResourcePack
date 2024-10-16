@@ -39,8 +39,8 @@
 	{"predicate":{"custom_model_data":103},"model":"item/head/undyne_armor"},
 
 	{"predicate":{"custom_model_data":40000},"model":"fda:item/head/loris"},
-	{"predicate":{"custom_model_data":42000},"model":"fda:item/head/numberfrisk"},
-	{"predicate":{"custom_model_data":42001},"model":"fda:item/head/numberfrisk_map"},
+	{"predicate":{"custom_model_data":42000},"model":"fda:item/head/ntfrisk"},
+	{"predicate":{"custom_model_data":42001},"model":"fda:item/head/ntfrisk_map"},
 	{"predicate":{"custom_model_data":48000},"model":"fda:item/head/misha"}
   ]
 }
