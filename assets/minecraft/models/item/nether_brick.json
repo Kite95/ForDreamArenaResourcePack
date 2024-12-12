@@ -41,6 +41,6 @@
 	{"predicate":{"custom_model_data":40000},"model":"fda:item/head/loris"},
 	{"predicate":{"custom_model_data":42000},"model":"fda:item/head/ntfrisk"},
 	{"predicate":{"custom_model_data":42001},"model":"fda:item/head/ntfrisk_map"},
-	{"predicate":{"custom_model_data":48000},"model":"fda:item/head/misha"}
+	{"predicate":{"custom_model_data":43000},"model":"fda:item/head/misha"}
   ]
 }
