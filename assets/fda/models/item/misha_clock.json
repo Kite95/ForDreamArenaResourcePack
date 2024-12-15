@@ -219,8 +219,9 @@
 			"translation": [-1, 1.5, 0]
 		},
 		"head": {
-			"translation": [0, -3.75, 0],
-			"scale": [3, 3, 3]
+			"rotation": [0, 180, 0],
+			"translation": [0, 7.75, 0],
+			"scale": [2.5, 2.5, 2.5]
 		},
 		"fixed": {
 			"translation": [0, 2, 0],
