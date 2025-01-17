@@ -160,7 +160,8 @@
 		{"predicate":{"custom_model_data":43014},"model":"fda:item/misha_suitcase_3"},
 		{"predicate":{"custom_model_data":43015},"model":"fda:item/misha_suitcase_4"},
 		{"predicate":{"custom_model_data":43015},"model":"fda:item/misha_suitcase_4"},
-		{"predicate":{"custom_model_data":43016},"model":"fda:item/misha_clock_display"}
+		{"predicate":{"custom_model_data":43016},"model":"fda:item/misha_clock_display"},
+		{"predicate":{"custom_model_data":43017},"model":"fda:item/misha_field"}
 	],
 	"display": {
 		"ground": {
