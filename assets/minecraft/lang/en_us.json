@@ -76,6 +76,12 @@
 	"scb.dtuse": "DTmove used: ",
 	"scb.playboss": "Boss Played: ",
 
+	"ray.chr": "Character: %1$s",
+	"ray.team": "Team: %1$s",
+	"ray.noteam": "Status: No team",
+	"ray.spec": "Status: Spectating",
+	"ray.nochr": "No character",
+
 	"set.parkour": "Smooth Quality",
 	"set.parkour0": "Smooth quality parkour has been turned off!",
 	"set.parkour1": "Smooth quality parkour has been turned on!",
@@ -391,7 +397,8 @@
 	"set.grdr.3": "§aMaximium (Both)§r",
 
 	"las.set.grvs": "Vote to Start",
-	"set.grvs": "Vote to start has been set to: %1$d!",
+	"set.grvs": " has been set to: %1$d!",
+	"set.grvs.d": "When enabled, the game starts only after enough players agree.",
 	"set.grvs.0": "§cOff§r",
 	"set.grvs.1": "§ahalf of the players must agree§r",
 	"set.grvs.2": "§athree-quarters of the players must agree§r",
@@ -410,8 +417,8 @@
 	"cht.vote.rule": "The rules changed. The vote has ended!",
 	"cht.vote.join": "You joined the vote!",
 	"cht.vote.quit": "You left the vote!",
-	"cht.vote.min": "You can't open a vote with less than 3 teams!",
-	"cht.vote.few": "Fewer than 3 teams on the field. The vote has ended!",
+	"cht.vote.min": "You can't open a vote with less than 4 teams!",
+	"cht.vote.few": "Fewer than 4 teams on the field. The vote has ended!",
 
 	"las.set.grfd": "Fall Damage",
 	"set.grfd": "Fall Damage has been set to: %1$d!",

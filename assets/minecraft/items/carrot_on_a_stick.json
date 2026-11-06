@@ -904,6 +904,34 @@
                 }
             },
             {
+                "threshold": 70001,
+                "model": {
+                    "type": "model",
+                    "model": "fda:item/loris_fireball"
+                }
+            },
+            {
+                "threshold": 70002,
+                "model": {
+                    "type": "model",
+                    "model": "fda:item/loris_bottlestar"
+                }
+            },
+            {
+                "threshold": 70003,
+                "model": {
+                    "type": "model",
+                    "model": "fda:item/loris_knife"
+                }
+            },
+            {
+                "threshold": 70004,
+                "model": {
+                    "type": "model",
+                    "model": "fda:item/loris_knife_x"
+                }
+            },
+            {
                 "threshold": 9043,
                 "model": {
                     "type": "model",

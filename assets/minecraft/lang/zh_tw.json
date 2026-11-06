@@ -76,6 +76,12 @@
 	"scb.dtuse": "決心技能使用次數：",
 	"scb.playboss": "成為Boss次數：",
 
+	"ray.chr": "角色：%1$s",
+	"ray.team": "隊伍：%1$s",
+	"ray.noteam": "狀態：未入隊",
+	"ray.spec": "狀態：旁觀",
+	"ray.nochr": "未選擇",
+
 	"set.parkour": "流暢畫質",
 	"set.parkour0": "流暢畫質跑酷被關閉了！",
 	"set.parkour1": "流暢畫質跑酷被開啟了！",
@@ -391,7 +397,8 @@
 	"set.grdr.3": "§a最大值（全部啟用）§r",
 
 	"las.set.grvs": "投票開始",
-	"set.grvs": "投票開始已經設定為：%1$d！",
+	"set.grvs": "已經設定為：%1$d！",
+	"set.grvs.d": "啟用後，需要足夠的玩家同意才會開始遊戲。",
 	"set.grvs.0": "§c關閉§r",
 	"set.grvs.1": "§a需半數玩家同意§r",
 	"set.grvs.2": "§a需四分之三玩家同意§r",
@@ -409,8 +416,8 @@
 	"cht.vote.rule": "規則更改，已結束投票！",
 	"cht.vote.join": "你加入了投票！",
 	"cht.vote.quit": "你退出了投票！",
-	"cht.vote.min": "您無法在少於3個隊伍下開始投票！",
-	"cht.vote.few": "場上隊伍不足3個，已結束投票！",
+	"cht.vote.min": "您無法在少於4個隊伍下開始投票！",
+	"cht.vote.few": "場上隊伍不足4個，已結束投票！",
 
 	"las.set.grfd": "掉落傷害",
 	"set.grfd": "掉落傷害已經設定為：%1$d！",

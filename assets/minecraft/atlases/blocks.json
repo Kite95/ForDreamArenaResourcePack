@@ -839,6 +839,26 @@
         {
             "type": "single",
             "resource": "minecraft:move/dark_aqua_heart"
+        },
+        {
+            "type": "single",
+            "resource": "fda:move/loris_fireball"
+        },
+        {
+            "type": "single",
+            "resource": "fda:move/loris_bottlestar"
+        },
+        {
+            "type": "single",
+            "resource": "fda:move/loris_knife"
+        },
+        {
+            "type": "single",
+            "resource": "fda:move/loris_knife_extra"
+        },
+        {
+            "type": "single",
+            "resource": "fda:skin/loris"
         }
     ]
 }

@@ -237,6 +237,13 @@
                     "type": "model",
                     "model": "item/head/undyne_armor"
                 }
+            },
+            {
+                "threshold": 70000,
+                "model": {
+                    "type": "model",
+                    "model": "fda:item/head/loris"
+                }
             }
         ]
     }

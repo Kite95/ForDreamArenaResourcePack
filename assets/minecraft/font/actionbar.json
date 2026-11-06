@@ -21,6 +21,20 @@
 				"\uF051\uF052\uF053\uF054\uF055\uF056\uF057\uF058"
 			]
 		},
+		{
+			"type": "bitmap",
+			"file": "hud:effects_fda.png",
+			"ascent": -43,
+			"height": 21,
+			"chars": [
+				"\uF401\uF402\uF403\uF404\uF405\uF406\uF407\uF408",
+				"\uF411\uF412\uF413\uF414\uF415\uF416\uF417\uF418",
+				"\uF421\uF422\uF423\uF424\uF425\uF426\uF427\uF428",
+				"\uF431\uF432\uF433\uF434\uF435\uF436\uF437\uF438",
+				"\uF441\uF442\uF443\uF444\uF445\uF446\uF447\uF448",
+				"\uF451\uF452\uF453\uF454\uF455\uF456\uF457\uF458"
+			]
+		},
         {
 			"type": "bitmap",
 			"file": "minecraft:font/dogs.png",

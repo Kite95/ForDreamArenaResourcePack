@@ -76,6 +76,12 @@
 	"scb.dtuse": "决心技能使用次数：",
 	"scb.playboss": "成为Boss次数：",
 
+	"ray.chr": "角色：%1$s",
+	"ray.team": "队伍：%1$s",
+	"ray.noteam": "状态：未入队",
+	"ray.spec": "状态：旁观",
+	"ray.nochr": "未选择",
+
 	"set.parkour": "流畅画质",
 	"set.parkour0": "流畅画质跑酷被关闭了！",
 	"set.parkour1": "流畅画质跑酷被开启了！",
@@ -391,7 +397,8 @@
 	"set.grdr.3": "§a全部启用§r",
 
 	"las.set.grvs": "投票开始",
-	"set.grvs": "投票开始已经设定为：%1$d！",
+	"set.grvs": "已经设定为：%1$d！",
+	"set.grvs.d": "启用后，需要足够的玩家同意才会开始游戏。",
 	"set.grvs.0": "§c关闭§r",
 	"set.grvs.1": "§a需半数玩家同意§r",
 	"set.grvs.2": "§a需四分之三玩家同意§r",
@@ -409,8 +416,8 @@
 	"cht.vote.rule": "规则更改，已结束投票！",
 	"cht.vote.join": "你加入了投票！",
 	"cht.vote.quit": "你退出了投票！",
-	"cht.vote.min": "您无法在少于3个队伍下开始投票！",
-	"cht.vote.few": "场上队伍不足3个，已结束投票！",
+	"cht.vote.min": "您无法在少于4个队伍下开始投票！",
+	"cht.vote.few": "场上队伍不足4个，已结束投票！",
 
 	"las.set.grfd": "掉落伤害",
 	"set.grfd": "掉落伤害已经设定为：%1$d！",
