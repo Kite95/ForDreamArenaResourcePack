@@ -1,0 +1,8 @@
+{
+	"parent": "item/glowstone_dust",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "move/dark_aqua_heart",
+		"particle": "move/dark_aqua_heart"
+	}
+}
