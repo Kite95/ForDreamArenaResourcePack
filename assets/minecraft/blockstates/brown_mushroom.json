@@ -1,8 +1,0 @@
-{
-    "variants": {
-        "": [{ "model": "block/sans_bone_1" },
-		{ "model": "block/sans_bone_2" },
-		{ "model": "block/sans_bone_3" },
-		{ "model": "block/sans_bone_4" }]
-    }
-}
