@@ -1,0 +1,4 @@
+{
+	"parent":"ut:item/move/character/frisk/save/main",
+	"gui_light": "side"
+}

@@ -11,238 +11,252 @@
                 "threshold": 1,
                 "model": {
                     "type": "model",
-                    "model": "item/head/sans"
+                    "model": "ut:head/sans"
                 }
             },
             {
                 "threshold": 2,
                 "model": {
                     "type": "model",
-                    "model": "item/head/papyrus"
+                    "model": "ut:head/papyrus"
                 }
             },
             {
                 "threshold": 3,
                 "model": {
                     "type": "model",
-                    "model": "item/head/undyne"
+                    "model": "ut:head/undyne"
                 }
             },
             {
                 "threshold": 4,
                 "model": {
                     "type": "model",
-                    "model": "item/head/frisk"
+                    "model": "ut:head/frisk"
                 }
             },
             {
                 "threshold": 5,
                 "model": {
                     "type": "model",
-                    "model": "item/head/flowey"
+                    "model": "ut:head/flowey"
                 }
             },
             {
                 "threshold": 6,
                 "model": {
                     "type": "model",
-                    "model": "item/head/mettaton"
+                    "model": "ut:head/mettaton"
                 }
             },
             {
                 "threshold": 7,
                 "model": {
                     "type": "model",
-                    "model": "item/head/muffet"
+                    "model": "ut:head/muffet"
                 }
             },
             {
                 "threshold": 8,
                 "model": {
                     "type": "model",
-                    "model": "item/head/chara"
+                    "model": "ut:head/chara"
                 }
             },
             {
                 "threshold": 9,
                 "model": {
                     "type": "model",
-                    "model": "item/head/toriel"
+                    "model": "ut:head/toriel"
                 }
             },
             {
                 "threshold": 10,
                 "model": {
                     "type": "model",
-                    "model": "item/head/asgore"
+                    "model": "ut:head/asgore"
                 }
             },
             {
                 "threshold": 11,
                 "model": {
                     "type": "model",
-                    "model": "item/head/asriel"
+                    "model": "ut:head/asriel"
                 }
             },
             {
                 "threshold": 12,
                 "model": {
                     "type": "model",
-                    "model": "item/head/tobyfox"
+                    "model": "ut:head/tobyfox"
                 }
             },
             {
                 "threshold": 13,
                 "model": {
                     "type": "model",
-                    "model": "item/head/alphys"
+                    "model": "ut:head/alphys"
                 }
             },
             {
                 "threshold": 14,
                 "model": {
                     "type": "model",
-                    "model": "item/head/napstablook"
+                    "model": "ut:head/napstablook"
                 }
             },
             {
                 "threshold": 15,
                 "model": {
                     "type": "model",
-                    "model": "item/head/maddummy"
+                    "model": "ut:head/maddummy"
                 }
             },
             {
                 "threshold": 16,
                 "model": {
                     "type": "model",
-                    "model": "item/head/mettatonex"
+                    "model": "ut:head/mettatonex"
                 }
             },
             {
                 "threshold": 17,
                 "model": {
                     "type": "model",
-                    "model": "item/head/sans"
+                    "model": "ut:head/sans"
                 }
             },
             {
                 "threshold": 18,
                 "model": {
                     "type": "model",
-                    "model": "item/head/papyrus"
+                    "model": "ut:head/papyrus"
                 }
             },
             {
                 "threshold": 19,
                 "model": {
                     "type": "model",
-                    "model": "item/head/undyne"
+                    "model": "ut:head/undyne"
                 }
             },
             {
                 "threshold": 20,
                 "model": {
                     "type": "model",
-                    "model": "item/head/frisk"
+                    "model": "ut:head/frisk"
                 }
             },
             {
                 "threshold": 21,
                 "model": {
                     "type": "model",
-                    "model": "item/head/flowey"
+                    "model": "ut:head/flowey"
                 }
             },
             {
                 "threshold": 22,
                 "model": {
                     "type": "model",
-                    "model": "item/head/mettaton"
+                    "model": "ut:head/mettaton"
                 }
             },
             {
                 "threshold": 23,
                 "model": {
                     "type": "model",
-                    "model": "item/head/muffet"
+                    "model": "ut:head/muffet"
                 }
             },
             {
                 "threshold": 24,
                 "model": {
                     "type": "model",
-                    "model": "item/head/default"
+                    "model": "ut:head/default"
                 }
             },
             {
                 "threshold": 25,
                 "model": {
                     "type": "model",
-                    "model": "item/head/toriel"
+                    "model": "ut:head/toriel"
                 }
             },
             {
                 "threshold": 26,
                 "model": {
                     "type": "model",
-                    "model": "item/head/asgore"
+                    "model": "ut:head/asgore"
                 }
             },
             {
                 "threshold": 27,
                 "model": {
                     "type": "model",
-                    "model": "item/head/asriel"
+                    "model": "ut:head/asriel"
                 }
             },
             {
                 "threshold": 28,
                 "model": {
                     "type": "model",
-                    "model": "item/head/tobyfox"
+                    "model": "ut:head/tobyfox"
                 }
             },
             {
                 "threshold": 29,
                 "model": {
                     "type": "model",
-                    "model": "item/head/alphys"
+                    "model": "ut:head/alphys"
                 }
             },
             {
                 "threshold": 30,
                 "model": {
                     "type": "model",
-                    "model": "item/head/napstablook"
+                    "model": "ut:head/napstablook"
                 }
             },
             {
                 "threshold": 31,
                 "model": {
                     "type": "model",
-                    "model": "item/head/maddummy"
+                    "model": "ut:head/maddummy"
                 }
             },
             {
                 "threshold": 32,
                 "model": {
                     "type": "model",
-                    "model": "item/head/mettatonex"
+                    "model": "ut:head/mettatonex"
                 }
             },
             {
                 "threshold": 103,
                 "model": {
                     "type": "model",
-                    "model": "item/head/undyne_armor"
+                    "model": "ut:head/undyne_armor"
                 }
             },
             {
                 "threshold": 70000,
                 "model": {
                     "type": "model",
-                    "model": "fda:item/head/loris"
+                    "model": "fda:head/loris"
+                }
+            },
+            {
+                "threshold": 71000,
+                "model": {
+                    "type": "model",
+                    "model": "fda:head/ntfrisk"
+                }
+            },
+            {
+                "threshold": 71001,
+                "model": {
+                    "type": "model",
+                    "model": "fda:head/ntfrisk_map"
                 }
             }
         ]

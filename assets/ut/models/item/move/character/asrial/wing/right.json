@@ -1,0 +1,10 @@
+{
+	"parent": "ut:item/move/character/asrial/wing/left",
+	"display": {
+		"head": {
+			"rotation": [0, -180, -17],
+			"translation": [57, -16, -3],
+			"scale": [3.0, 3.0, 3.0]
+		}
+	}
+}

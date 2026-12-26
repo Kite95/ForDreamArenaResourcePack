@@ -4,14 +4,14 @@
         "property": "custom_model_data",
         "fallback": {
             "type": "model",
-            "model": "item/emerald"
+            "model": "ut:item/move/character/asgore/crown/main"
         },
         "entries": [
             {
                 "threshold": 1,
                 "model": {
                     "type": "model",
-                    "model": "item/pufferfish"
+                    "model": "ut:item/move/character/asgore/crown/in_head"
                 }
             }
         ]

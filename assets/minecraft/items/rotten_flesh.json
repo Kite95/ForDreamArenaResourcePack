@@ -4,42 +4,42 @@
         "property": "custom_model_data",
         "fallback": {
             "type": "model",
-            "model": "item/rotten_flesh"
+            "model": "ut:item/move/character/alphys/syringe/0"
         },
         "entries": [
             {
                 "threshold": 12,
                 "model": {
                     "type": "model",
-                    "model": "item/rotten_flesh_6"
+                    "model": "ut:item/move/character/alphys/syringe/1"
                 }
             },
             {
                 "threshold": 24,
                 "model": {
                     "type": "model",
-                    "model": "item/rotten_flesh_10"
+                    "model": "ut:item/move/character/alphys/syringe/2"
                 }
             },
             {
                 "threshold": 36,
                 "model": {
                     "type": "model",
-                    "model": "item/rotten_flesh_14"
+                    "model": "ut:item/move/character/alphys/syringe/3"
                 }
             },
             {
                 "threshold": 48,
                 "model": {
                     "type": "model",
-                    "model": "item/rotten_flesh_18"
+                    "model": "ut:item/move/character/alphys/syringe/4"
                 }
             },
             {
                 "threshold": 99,
                 "model": {
                     "type": "model",
-                    "model": "item/rotten_flesh_prj"
+                    "model": "ut:item/move/character/alphys/syringe/prj"
                 }
             }
         ]

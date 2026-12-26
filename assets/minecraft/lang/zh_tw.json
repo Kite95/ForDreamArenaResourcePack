@@ -76,11 +76,6 @@
 	"scb.dtuse": "決心技能使用次數：",
 	"scb.playboss": "成為Boss次數：",
 
-	"ray.chr": "角色：%1$s",
-	"ray.team": "隊伍：%1$s",
-	"ray.noteam": "狀態：未入隊",
-	"ray.spec": "狀態：旁觀",
-	"ray.nochr": "未選擇",
 
 	"set.parkour": "流暢畫質",
 	"set.parkour0": "流暢畫質跑酷被關閉了！",
@@ -88,7 +83,7 @@
 	"set.parkour2": "如果玩家在遊玩時會感受到明顯延遲，嘗試關閉流暢畫質！",
 
 	"chr.surprise": "...?",
-	"chr.soon": "即將到來",
+	"chr.soon": "即將到來...吧",
 	"ft.dok": "全知之狗",
 
 	"chr.neb.mpn": "命令方塊",
@@ -114,7 +109,7 @@
 	"cre.big.link.youtube.dsc1": "[英文] 展示我們的Minecraft作品的頻道！",
 	"cre.big.link.youtube.dsc2": "[中文] 不定期更新Minecraft技術+娛樂影片的頻道！",
 	"cre.big.link.youtube.dsc3": "[中文] 不定期更新Minecraft建築相關影片的頻道！",
-	"cre.big.link.youtube.dsc4": "[中文] 興趣使然, 隨興更新的頻道! ",
+	"cre.big.link.youtube.dsc4": "[中文] 興趣使然, 隨興更新的頻道！",
 	"cre.big.link.bilibili": "§3§l[§f§lBILIBILI§3§l]§r ",
 	"cre.big.link.bilibili.dsc1": "[中文] 不定期更新Minecraft技術+娛樂影片的頻道！",
 	"cre.big.link.bilibili.dsc2": "[中文] 不定期更新Minecraft建築相關影片的頻道！",
@@ -221,7 +216,7 @@
 	"cre.sp7.dsc": "一個富有的測試玩家。",
 
 	"cre.plzwait": "請先等待其他玩家結束特殊事件！",
-	"cre.toofar": "請站的離按鈕更近一點!",
+	"cre.toofar": "請站的離按鈕更近一點！",
 	"cre.inuse": "房間正在被使用！",
 	"cre.wip": "這個房間還在製作中！你現在體驗的是超BETA版。",
 
@@ -378,7 +373,7 @@
 	"las.tut.small": "Flowey",
 
 	"las.set.grsc": "角色切換",
-	"set.grsc": "角色切換現在已經%1$d!",
+	"set.grsc": "角色切換現在已經%1$d！",
 
 	"las.set.grhd": "血量顯示",
 	"set.grhd": "血量顯示已設置為%1$d！",
@@ -387,7 +382,7 @@
 	"set.grhd.2": "§a生命條§r",
 
 	"las.set.grtu": "隊伍制服",
-	"set.grtu": "隊伍制服現在已經%1$d!",
+	"set.grtu": "隊伍制服現在已經%1$d！",
 
 	"las.set.grdr": "決心規則",
 	"set.grdr": "決心規則已經設定為：%1$d！",
@@ -396,35 +391,8 @@
 	"set.grdr.2": "§a重生時保留§r",
 	"set.grdr.3": "§a最大值（全部啟用）§r",
 
-	"las.set.grvs": "投票開始",
-	"set.grvs": "已經設定為：%1$d！",
-	"set.grvs.d": "啟用後，需要足夠的玩家同意才會開始遊戲。",
-	"set.grvs.0": "§c關閉§r",
-	"set.grvs.1": "§a需半數玩家同意§r",
-	"set.grvs.2": "§a需四分之三玩家同意§r",
-	"set.grvs.3": "§a需全員同意§r",
-	"las.set.start.vote": "投票開始 %1$s/%2$s",
-	"cht.vote.yes": "%1$s 已投票開始！(%2$s/%3$s)",
-	"cht.vote.no": "%1$s 取消了投票。(%2$s/%3$s)",
-	"cht.vote.end": "目前投票已結束。",
-	"cht.vote.spec": "旁觀者不能投票！",
-	"cht.vote.noteam": "請先加入一個隊伍再投票！",
-	"cht.vote.busy": "投票進行中",
-	"cht.vote.open": "%1$s開啟了投票！",
-	"cht.vote.close": "%1$s關閉了投票！",
-	"cht.vote.leave": "由於%1$s已離開，已結束投票！",
-	"cht.vote.rule": "規則更改，已結束投票！",
-	"cht.vote.join": "你加入了投票！",
-	"cht.vote.quit": "你退出了投票！",
-	"cht.vote.min": "您無法在少於4個隊伍下開始投票！",
-	"cht.vote.few": "場上隊伍不足4個，已結束投票！",
 
-	"las.set.grfd": "掉落傷害",
-	"set.grfd": "掉落傷害已經設定為：%1$d！",
-	"set.grfd.0": "§c關閉§r",
-	"set.grfd.1": "§a25%§r",
-	"set.grfd.2": "§a50%§r",
-	"set.grfd.3": "§a100%§r",
+
 
 	"las.set.gra1": "邊界收縮",
 	"las.set.gra2": "死亡重生",
@@ -480,7 +448,7 @@
 	"las.set.grf2": "目標分數",
 	"las.set.grf3": "終結獎勵",
 	"set.grf2": "目標分數已設置為§a捕獲%1$d隻狗§r！",
-	"set.grf1": "狗狗的行為模式已設定為%1$d!",
+	"set.grf1": "狗狗的行為模式已設定為%1$d！",
 	"set.grf1.0": "§a神煩§r",
 
 	"las.set.grg2":"攻守互換",
@@ -500,7 +468,7 @@
 	"las.set.grdg": "決心自然回復",
 	"las.set.grkb": "終結奬勵",
 	"las.set.grwh": "自癒效果",
-	"set.grbds": "死亡靈魂掉落已被: %1$d!",
+	"set.grbds": "死亡靈魂掉落已被: %1$d！",
 	"set.grwh": "自癒效果已%1$d！",
 	"set.grdtmx": "決心值上限已被設為: %1$d%%！",
 	"set.grhpmx": "血量上限已被設為: %1$d%%！",
@@ -693,7 +661,7 @@
 	"cht.set.wrn3": "您無法在少於2個隊伍下開始遊戲！",
 	"cht.set.wrn4": "您無法在多於2個隊伍下遊玩本競技場！",
 	"cht.set.wrn5": "Boss戰模式下不允許組隊遊玩！",
-	"cht.set.wrn6": "你還尚未解鎖這張地圖!",
+	"cht.set.wrn6": "你還尚未解鎖這張地圖！",
 	"cht.set.wrn7": "你無法在亂鬥地圖中遊玩這個遊戲模式！",
 	"cht.set.wrn8": "你只能在攻防戰專用地圖中遊玩這個模式！",
 
@@ -873,10 +841,6 @@
 	"tem.6": "毅力",
 	"tem.7": "仁慈",
 	"tem.8": "怪物",
-	"tem.9": "虛無",
-	"tem.10": "仇恨",
-	"tem.11": "恐懼",
-	"tem.12": "理智",
 	"tem.chat": "隊伍聊天室",
 
 	"soul.1": "充滿了決心",
@@ -887,10 +851,6 @@
 	"soul.6": "傷害減免",
 	"soul.7": "瞬間治癒",
 	"soul.8": "敵方暈眩",
-	"soul.9": "虛化自身",
-	"soul.10": "攻擊提升",
-	"soul.11": "震懾敵方",
-	"soul.12": "雙重回復",
 
 	"wrn.mp": "你沒有足夠的魔法值！",
 	"wrn.wl": "你的意志力過低！",
@@ -931,7 +891,6 @@
 
 	"sts.infatuated": "魅惑",
 	"sts.stunned": "眩暈",
-	"sts.fear": "恐懼",
 	"sts.shocked": "麻痺",
 	"sts.excl": "！",
 	"sts.nomercy": "No Mercy.",
@@ -952,17 +911,6 @@
 	"mng.maze.retry1": "點擊這個按鈕以傳送並回到",
 	"mng.maze.retry2": "彩色迷宮的起點。",
 
-	"itm.vote": "投票",
-	"itm.vote1": "右鍵加入或退出投票。",
-	"itm.vote.close": "關閉投票",
-	"itm.vote.close1": "你是本次投票發起人。",
-	"itm.vote.close2": "右鍵以關閉投票",
-	"itm.vote.join": "加入投票",
-	"itm.vote.join1": "你還沒有參加本次投票。",
-	"itm.vote.join2": "右鍵以加入投票",
-	"itm.vote.quit": "退出投票",
-	"itm.vote.quit1": "你正在參加本次投票。",
-	"itm.vote.quit2": "右鍵以退出投票",
 	"itm.spare": "饒恕",
 	"itm.spare1": "對一名敵人展現仁慈。如果對方的意",
 	"itm.spare2": "志力足夠低的話，饒恕它並將它移出",
@@ -1417,7 +1365,6 @@
 	"chr.mettatonex.passive3": "增益。",
 	"chr.mettatonex.passive4": "",
 
-	"chr.gaster.mp": "Windings",
 	"chr.neb.mp": "魷魚飛彈",
 	"chr.ak.mp": "拖稿",
 	"chr.sy.mp": "虛幻傀儡",
@@ -1433,24 +1380,7 @@
 	"dok.line-8": "正義靈魂的效果是極速加速，它的初始速度非常快，但效果隨著時間會變得越來越弱。",
 	"dok.line-9": "仁慈靈魂可以立即為你恢復三分之一的生命值，可以在緊要關頭使用並存活下來。",
 	"dok.line-10": "怪物靈魂可以將附近敵人暈眩2秒，與其他技能結合在一起即可使出強大的連擊。",
-	"dok.line-51": "虛無靈魂會短暫虛化自身：無法被鎖定、抵抗部分傷害，並獲得逐漸減弱的速度提升。",
-	"dok.line-52": "仇恨靈魂會根據已損失的生命值提升攻擊力，殘血時提升更高（有上限）。",
-	"dok.line-53": "恐懼靈魂會震懾附近敵人，施加恐懼效果，用來打斷對方的攻勢。",
-	"dok.line-54": "理智能量會同時緩慢回復生命值，並立刻回復一部分意志力——雙重回復。",
 
-	"dok.bracket0": "§7[%1$d§7]",
-	"dok.menu.0": "狗狗嗅了嗅你的靈魂...朝你搖了搖尾巴。",
-	"dok.menu.spec.1": "狗狗感覺到附近有幽靈...它豎起了耳朵。",
-	"dok.menu.spec.2": "狗狗朝虛空汪了一聲。",
-	"dok.menu.spec.3": "...有什麼東西在看著這邊。狗狗把臉埋進了前爪裡。",
-	"dok.menu.spec.4": "狗狗嗅了嗅空氣，卻什麼也聞不到。",
-	"dok.menu.soul": "靈魂",
-	"dok.menu.chr": "角色",
-	"dok.menu.random": "隨便問問",
-	"dok.menu.no": "算了",
-	"dok.menu.noteam": "狗狗背過身去...看來你得先加入一個隊伍。",
-	"dok.menu.nochr": "狗狗背過身去...看來你得先選擇一個角色。",
-	"dok.menu.cancel": "狗狗又躺回去睡覺了。",
 
 	"dok.line-11": "小心充滿決心的Alphys。她的子彈速度會提升，使你更難迴避她的攻擊。",
 	"dok.line-12": "被注入決心的目標的主要技能會得到強化，令它的強度和速度顯著地提升。",
@@ -1731,7 +1661,7 @@
 
 	"tut.a1": "哈囉！",
 	"tut.a1e1.1": "我是§eFLOWEY§r！",
-	"tut.a1e1.2": "是我，§eFLOWEY§r!",
+	"tut.a1e1.2": "是我，§eFLOWEY§r！",
 	"tut.a2.1": "一朵名叫§eFLOWEY§r的花！",
 	"tut.a2.2": "你最好的朋友！",
 	"tut.a3.1": "你才剛來到§e地底世界§r，沒錯吧？",
@@ -1782,7 +1712,7 @@
 	"tut.g4": "§e次要技能§r一般都有一些特殊效果。",
 	"tut.g5": "比如說，這些藍色骨頭...",
 	"tut.g5e1": "其實，我根本不需要告訴你！",
-	"tut.g5e2": "你可以打開你的§e物品欄§r來查看技能的§e物品介紹§r!",
+	"tut.g5e2": "你可以打開你的§e物品欄§r來查看技能的§e物品介紹§r！",
 	"tut.g6.1": "學得真快...",
 	"tut.g6.2": "可以看到，如果站着不動就不會受到傷害！",
 	"tut.g6.3": "像§e物品介紹§r裡面寫的那樣，你只能命中正在移動中的目標！!",
@@ -1925,7 +1855,7 @@
 	"stut.r7.7": "只是要注意你如果這麼做的話會微小的減少你的§6意志力§r，",
 	"stut.r7.8": "就只有那麼一點點而已。除非你使用得太頻繁，不然它並不怎麼會傷害到你。",
 
-	"stut.r8.0": "§e靈魂§r!",
+	"stut.r8.0": "§e靈魂§r！",
 	"stut.r8.1": "靈魂是你的生命存在的核心！",
 	"stut.r8.2": "在特定的遊戲模式裡面，你會可以通過消滅敵人來收割他們的靈魂。",
 	"stut.r8.3": "靈魂可能是你會需要為了獲勝來收集的關鍵物品，或者...",
@@ -1947,10 +1877,6 @@
 	"stut.r8.e2.s6": "將你受到的所有傷害降低75%！",
 	"stut.r8.e2.s7": "使用的瞬間為你恢復三分之一的§e生命值§r！",
 	"stut.r8.e2.s8": "使用的瞬間將16格半徑內的所有敵人眩暈2秒鐘！",
-	"stut.r8.e2.s9": "使你獲得加速buff並虛化自身，發動攻擊時短暫實化0.5秒鐘！",
-	"stut.r8.e2.s10": "使你根據已損失的§e生命值§r，造成額外傷害！",
-	"stut.r8.e2.s11": "使用的瞬間將16格半徑內的所有敵人陷入恐懼3秒鐘！",
-	"stut.r8.e2.s12": "使你持續恢復總共30%的§e生命值§r、70%的§6意志力§r！",
 
 	"stut.r9.0": "§e遊戲設定§r！",
 	"stut.r9.1": "當你能進到這房間，代表你已經玩過了很多場了吧？",
@@ -2052,7 +1978,7 @@
 
 	"adv.other": "其他進度",
 	"adv.other.lore": "",
-	"adv.chr": "角色進度",
+	"adv.chr": "UTA角色進度",
 	"adv.chr.lore": "",
 
 	"adv.chr.play1": "",
@@ -2199,5 +2125,5 @@
 	"adv.credit.nohit.lore": "在特殊事件中避開所有的攻擊",
 	"adv.credit.nohit.unlock": "奬勵：Sans (亂鬥競技場)",
 	"adv.credit.itsyou": "熟悉的面容",
-	"adv.credit.itsyou.lore": "在銘謝房間中找到你的頭顱 (感謝你!)"
+	"adv.credit.itsyou.lore": "在銘謝房間中找到你的頭顱 (感謝你！)"
 }

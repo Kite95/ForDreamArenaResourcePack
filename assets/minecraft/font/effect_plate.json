@@ -1,0 +1,56 @@
+{
+	"providers": [
+		{
+			"type": "space",
+			"advances": {
+				" ": 4,
+				"\n": 0,
+				"\u200c": 0,
+				"\uE101": -7,
+				"\uE102": 3,
+				"\uE111": -11,
+				"\uE112": 2,
+				"\uE121": -15,
+				"\uE122": 2
+			}
+		},
+		{
+			"type": "bitmap",
+			"file": "hud:effects.png",
+			"ascent": 16,
+			"height": 21,
+			"chars": [
+				"\uF001\uF002\uF003\uF004\uF005\uF006\uF007\uF008",
+				"\uF011\uF012\uF013\uF014\uF015\uF016\uF017\uF018",
+				"\uF021\uF022\uF023\uF024\uF025\uF026\uF027\uF028",
+				"\uF031\uF032\uF033\uF034\uF035\uF036\uF037\uF038",
+				"\uF041\uF042\uF043\uF044\uF045\uF046\uF047\uF048",
+				"\uF051\uF052\uF053\uF054\uF055\uF056\uF057\uF058"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "hud:effects_fda.png",
+			"ascent": 16,
+			"height": 21,
+			"chars": [
+				"\uF401\uF402\uF403\uF404\uF405\uF406\uF407\uF408",
+				"\uF411\uF412\uF413\uF414\uF415\uF416\uF417\uF418",
+				"\uF421\uF422\uF423\uF424\uF425\uF426\uF427\uF428",
+				"\uF431\uF432\uF433\uF434\uF435\uF436\uF437\uF438",
+				"\uF441\uF442\uF443\uF444\uF445\uF446\uF447\uF448",
+				"\uF451\uF452\uF453\uF454\uF455\uF456\uF457\uF458"
+			]
+		},
+		{
+			"type": "bitmap",
+			"file": "minecraft:misc/effects_old.png",
+			"ascent": 16,
+			"height": 21,
+			"chars": [
+				"\uF081\uF082\uF083",
+				"\uF091\uF092\uF093"
+			]
+		}
+	]
+}

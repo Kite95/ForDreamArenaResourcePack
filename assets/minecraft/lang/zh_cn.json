@@ -76,11 +76,6 @@
 	"scb.dtuse": "决心技能使用次数：",
 	"scb.playboss": "成为Boss次数：",
 
-	"ray.chr": "角色：%1$s",
-	"ray.team": "队伍：%1$s",
-	"ray.noteam": "状态：未入队",
-	"ray.spec": "状态：旁观",
-	"ray.nochr": "未选择",
 
 	"set.parkour": "流畅画质",
 	"set.parkour0": "流畅画质跑酷被关闭了！",
@@ -88,7 +83,7 @@
 	"set.parkour2": "如果玩家在游玩时会感受到明显延迟，尝试关闭流畅画质！",
 
 	"chr.surprise": "...?",
-	"chr.soon": "即将到来",
+	"chr.soon": "即将到来...吧",
 	"ft.dok": "全知之狗",
 
 	"chr.neb.mpn": "命令方块",
@@ -378,7 +373,7 @@
 	"las.tut.small": "Flowey",
 
 	"las.set.grsc": "角色切换",
-	"set.grsc": "角色切换现在已经%1$d!",
+	"set.grsc": "角色切换现在已经%1$d！",
 
 	"las.set.grhd": "血量显示",
 	"set.grhd": "血量显示已设置为%1$d！",
@@ -387,7 +382,7 @@
 	"set.grhd.2": "§a生命条§r",
 
 	"las.set.grtu": "队伍制服",
-	"set.grtu": "队伍制服现在已经%1$d!",
+	"set.grtu": "队伍制服现在已经%1$d！",
 
 	"las.set.grdr": "决心规则",
 	"set.grdr": "决心规则已经设定为：%1$d！",
@@ -396,35 +391,8 @@
 	"set.grdr.2": "§a重生时保留§r",
 	"set.grdr.3": "§a全部启用§r",
 
-	"las.set.grvs": "投票开始",
-	"set.grvs": "已经设定为：%1$d！",
-	"set.grvs.d": "启用后，需要足够的玩家同意才会开始游戏。",
-	"set.grvs.0": "§c关闭§r",
-	"set.grvs.1": "§a需半数玩家同意§r",
-	"set.grvs.2": "§a需四分之三玩家同意§r",
-	"set.grvs.3": "§a需全员同意§r",
-	"las.set.start.vote": "投票开始 %1$s/%2$s",
-	"cht.vote.yes": "%1$s 已投票开始！(%2$s/%3$s)",
-	"cht.vote.no": "%1$s 取消了投票。(%2$s/%3$s)",
-	"cht.vote.end": "当前投票已结束。",
-	"cht.vote.spec": "旁观者不能投票！",
-	"cht.vote.noteam": "请先加入一个队伍再投票！",
-	"cht.vote.busy": "投票进行中",
-	"cht.vote.open": "%1$s开启了投票！",
-	"cht.vote.close": "%1$s关闭了投票！",
-	"cht.vote.leave": "由于%1$s已离开，已结束投票！",
-	"cht.vote.rule": "规则更改，已结束投票！",
-	"cht.vote.join": "你加入了投票！",
-	"cht.vote.quit": "你退出了投票！",
-	"cht.vote.min": "您无法在少于4个队伍下开始投票！",
-	"cht.vote.few": "场上队伍不足4个，已结束投票！",
 
-	"las.set.grfd": "掉落伤害",
-	"set.grfd": "掉落伤害已经设定为：%1$d！",
-	"set.grfd.0": "§c关闭§r",
-	"set.grfd.1": "§a25%§r",
-	"set.grfd.2": "§a50%§r",
-	"set.grfd.3": "§a100%§r",
+
 
 	"las.set.gra1": "边界收缩",
 	"las.set.gra2": "死亡重生",
@@ -480,7 +448,7 @@
 	"las.set.grf2": "目标分数",
 	"las.set.grf3": "终结奖励",
 	"set.grf2": "目标分数已设置为§a捕获%1$d只狗§r！",
-	"set.grf1": "狗狗的行为模式已设定为%1$d!",
+	"set.grf1": "狗狗的行为模式已设定为%1$d！",
 	"set.grf1.0": "§a神烦§r",
 
 	"las.set.grg2":"攻守互换",
@@ -813,6 +781,7 @@
 	"gminfo.7.5": "此外，每一条命开始时，玩家可以开启背",
 	"gminfo.7.6": "包并切换角色。",
 
+
 	"itm.bosssoul": "%1$d的灵魂",
 	"itm.bosssoul.b": "灵魂效果： %1$d",
 	"itm.bosssoul.0": "成为BOSS后，你可以通过吸收",
@@ -873,10 +842,6 @@
 	"tem.6": "毅力",
 	"tem.7": "仁慈",
 	"tem.8": "怪物",
-	"tem.9": "虚无",
-	"tem.10": "仇恨",
-	"tem.11": "恐惧",
-	"tem.12": "理智",
 	"tem.chat": "队伍聊天室",
 
 	"soul.1": "充满了决心",
@@ -887,10 +852,6 @@
 	"soul.6": "伤害减免",
 	"soul.7": "瞬间治愈",
 	"soul.8": "敌方晕眩",
-	"soul.9": "虚化自身",
-	"soul.10": "攻击提升",
-	"soul.11": "震慑敌方",
-	"soul.12": "双重回复",
 
 	"wrn.mp": "你没有足够的魔法值！",
 	"wrn.wl": "你的意志力过低！",
@@ -931,7 +892,6 @@
 
 	"sts.infatuated": "魅惑",
 	"sts.stunned": "眩晕",
-	"sts.fear": "恐惧",
 	"sts.shocked": "麻痹",
 	"sts.excl": "！",
 	"sts.nomercy": "No Mercy.",
@@ -952,15 +912,6 @@
 	"mng.maze.retry1": "点击这个按钮以传送并回到",
 	"mng.maze.retry2": "彩色迷宫的起点。",
 
-	"itm.vote.close": "关闭投票",
-	"itm.vote.close1": "你是本次投票发起人。",
-	"itm.vote.close2": "右键以关闭投票",
-	"itm.vote.join": "加入投票",
-	"itm.vote.join1": "你还没有参加本次投票。",
-	"itm.vote.join2": "右键以加入投票",
-	"itm.vote.quit": "退出投票",
-	"itm.vote.quit1": "你正在参加本次投票。",
-	"itm.vote.quit2": "右键以退出投票",
 	"itm.spare": "饶恕",
 	"itm.spare1": "对一名敌人展现仁慈。如果对方的意",
 	"itm.spare2": "志力足够低的话，饶恕它并将它移出",
@@ -1415,7 +1366,6 @@
 	"chr.mettatonex.passive3": "增益。",
 	"chr.mettatonex.passive4": "",
 
-	"chr.gaster.mp": "Windings",
 	"chr.neb.mp": "鱿鱼导弹",
 	"chr.ak.mp": "拖稿",
 	"chr.sy.mp": "虚幻傀儡",
@@ -1431,24 +1381,7 @@
 	"dok.line-8": "正义灵魂的效果是极速加速，它的初始速度非常快，但是效果随着时间会变得越来越弱。",
 	"dok.line-9": "仁慈灵魂可以立即回复三分之一的生命值，可以在紧要关头使用并存活下来。",
 	"dok.line-10": "怪物灵魂可以将附近敌人晕眩2秒，与其他技能结合在一起即可使出强大的连击。",
-	"dok.line-51": "虚无灵魂会短暂虚化自身：无法被锁定、抵抗部分伤害，并获得逐渐减弱的速度提升。",
-	"dok.line-52": "仇恨灵魂会根据已损失的生命值提升攻击力，残血时提升更高（有上限）。",
-	"dok.line-53": "恐惧灵魂会震慑附近敌人，施加恐惧效果，用来打断对方的攻势。",
-	"dok.line-54": "理智能量会同时缓慢回复生命值，并立刻回复一部分意志力——双重回复。",
 
-	"dok.bracket0": "§7[%1$d§7]",
-	"dok.menu.0": "狗狗嗅了嗅你的灵魂...朝你摇了摇尾巴。",
-	"dok.menu.spec.1": "狗狗感觉到附近有幽灵...它竖起了耳朵。",
-	"dok.menu.spec.2": "狗狗朝虚空汪了一声。",
-	"dok.menu.spec.3": "...有什么东西在看着这边。狗狗把脸埋进了前爪里。",
-	"dok.menu.spec.4": "狗狗嗅了嗅空气，却什么也闻不到。",
-	"dok.menu.soul": "灵魂",
-	"dok.menu.chr": "角色",
-	"dok.menu.random": "随便问问",
-	"dok.menu.no": "算了",
-	"dok.menu.noteam": "狗狗背过身去...看来你得先加入一个队伍。",
-	"dok.menu.nochr": "狗狗背过身去...看来你得先选择一个角色。",
-	"dok.menu.cancel": "狗狗又躺回去睡觉了。",
 
 	"dok.line-11": "小心充满决心的Alphys。她的子弹速度会提升，使你更难回避她的攻击。",
 	"dok.line-12": "被注入决心的目标的主要技能会得到强化，令它的强度和速度显着地提升。",
@@ -1945,10 +1878,6 @@
 	"stut.r8.e2.s6": "将你受到的所有伤害降低75%！",
 	"stut.r8.e2.s7": "使用的瞬间为你恢复三分之一的§e生命值§r！",
 	"stut.r8.e2.s8": "使用的瞬间将16格半径内的所有敌人眩晕2秒钟！",
-	"stut.r8.e2.s9": "使你获得加速buff并虚化自身，发动攻击时短暂实化0.5秒钟！",
-	"stut.r8.e2.s10": "使你根据已损失的§e生命值§r，造成额外伤害！",
-	"stut.r8.e2.s11": "使用的瞬间将16格半径内的所有敌人陷入恐惧3秒钟！",
-	"stut.r8.e2.s12": "使你持续恢复总共30%的§e生命值§r、70%的§6意志力§r！",
 
 	"stut.r9.0": "§e游戏设定§r！",
 	"stut.r9.1": "当你能进到这房间，代表你已经玩过了很多场了吧？",
@@ -2050,7 +1979,7 @@
 
 	"adv.other": "其他进度",
 	"adv.other.lore": "",
-	"adv.chr": "角色进度",
+	"adv.chr": "UTA角色进度",
 	"adv.chr.lore": "",
 
 	"adv.chr.play1": "",

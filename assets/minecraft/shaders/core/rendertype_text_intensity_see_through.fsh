@@ -15,7 +15,7 @@ void main() {
     vec3 swapped;
     vec4 color;
     if (try_swap(vertexColor.rgb, swapped)) {
-        color = texel * vec4(swapped, 1.0);
+        color = texel * vec4(swapped, vertexColor.a);
     } else {
         color = texel * vertexColor;
     }

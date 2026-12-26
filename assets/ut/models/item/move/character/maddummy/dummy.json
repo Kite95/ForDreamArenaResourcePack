@@ -1,0 +1,8 @@
+{
+	"credit": "Made with Blockbench",
+    "parent": "ut:item/move/character/maddummy/red_dummy",
+	"textures": {
+		"0": "move/dummy",
+		"particle": "move/dummy"
+	}
+}

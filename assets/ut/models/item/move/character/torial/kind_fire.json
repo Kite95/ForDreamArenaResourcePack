@@ -1,0 +1,13 @@
+{
+	"credit": "Made with Blockbench",
+	"parent": "ut:item/move/character/torial/fireball",
+	"textures": {
+		"1": "move/fireball_green"
+	},
+	"display": {
+		"head": {
+			"translation": [0, -33, 0],
+			"scale": [2.25, 2.25, 2.25]
+		}
+	}
+}

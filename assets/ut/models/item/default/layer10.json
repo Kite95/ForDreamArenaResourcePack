@@ -1,0 +1,6 @@
+{
+    "parent": "ut:item/default/layer1",
+	"textures": {
+		"layer0": "misc/layer10"
+	}
+}

@@ -4,49 +4,49 @@
         "property": "custom_model_data",
         "fallback": {
             "type": "model",
-            "model": "item/cupcake_5"
+            "model": "ut:item/move/character/muffet/cupcake/5"
         },
         "entries": [
             {
                 "threshold": 1,
                 "model": {
                     "type": "model",
-                    "model": "item/cupcake_0"
+                    "model": "ut:item/move/character/muffet/cupcake/0"
                 }
             },
             {
                 "threshold": 2,
                 "model": {
                     "type": "model",
-                    "model": "item/cupcake_1"
+                    "model": "ut:item/move/character/muffet/cupcake/1"
                 }
             },
             {
                 "threshold": 3,
                 "model": {
                     "type": "model",
-                    "model": "item/cupcake_2"
+                    "model": "ut:item/move/character/muffet/cupcake/2"
                 }
             },
             {
                 "threshold": 4,
                 "model": {
                     "type": "model",
-                    "model": "item/cupcake_3"
+                    "model": "ut:item/move/character/muffet/cupcake/3"
                 }
             },
             {
                 "threshold": 5,
                 "model": {
                     "type": "model",
-                    "model": "item/cupcake_f"
+                    "model": "ut:item/move/character/muffet/cupcake/f"
                 }
             },
             {
                 "threshold": 6,
                 "model": {
                     "type": "model",
-                    "model": "item/cupcake_d"
+                    "model": "ut:item/move/character/muffet/cupcake/d"
                 }
             }
         ]

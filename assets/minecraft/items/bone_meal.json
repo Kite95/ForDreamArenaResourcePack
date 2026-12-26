@@ -5,182 +5,182 @@
         "property": "custom_model_data",
         "fallback": {
             "type": "model",
-            "model": "item/bone_meal"
+            "model": "ut:item/move/character/sans/gaster_blaster/main"
         },
         "entries": [
             {
                 "threshold": 1,
                 "model": {
                     "type": "model",
-                    "model": "item/flat1"
+                    "model": "ut:hud/flat1"
                 }
             },
             {
                 "threshold": 2,
                 "model": {
                     "type": "model",
-                    "model": "item/flat2"
+                    "model": "ut:hud/flat2"
                 }
             },
             {
                 "threshold": 3,
                 "model": {
                     "type": "model",
-                    "model": "item/flat3"
+                    "model": "ut:hud/flat3"
                 }
             },
             {
                 "threshold": 4,
                 "model": {
                     "type": "model",
-                    "model": "item/flat4"
+                    "model": "ut:hud/flat4"
                 }
             },
             {
                 "threshold": 5,
                 "model": {
                     "type": "model",
-                    "model": "item/flat5"
+                    "model": "ut:hud/flat5"
                 }
             },
             {
                 "threshold": 6,
                 "model": {
                     "type": "model",
-                    "model": "item/flat6"
+                    "model": "ut:hud/flat6"
                 }
             },
             {
                 "threshold": 7,
                 "model": {
                     "type": "model",
-                    "model": "item/flat7"
+                    "model": "ut:hud/flat7"
                 }
             },
             {
                 "threshold": 8,
                 "model": {
                     "type": "model",
-                    "model": "item/flat8"
+                    "model": "ut:hud/flat8"
                 }
             },
             {
                 "threshold": 9,
                 "model": {
                     "type": "model",
-                    "model": "item/flat9"
+                    "model": "ut:hud/flat9"
                 }
             },
             {
                 "threshold": 10,
                 "model": {
                     "type": "model",
-                    "model": "item/flat10"
+                    "model": "ut:hud/flat10"
                 }
             },
             {
                 "threshold": 11,
                 "model": {
                     "type": "model",
-                    "model": "item/layer1"
+                    "model": "ut:item/default/layer1"
                 }
             },
             {
                 "threshold": 12,
                 "model": {
                     "type": "model",
-                    "model": "item/layer2"
+                    "model": "ut:item/default/layer2"
                 }
             },
             {
                 "threshold": 13,
                 "model": {
                     "type": "model",
-                    "model": "item/layer3"
+                    "model": "ut:item/default/layer3"
                 }
             },
             {
                 "threshold": 14,
                 "model": {
                     "type": "model",
-                    "model": "item/layer4"
+                    "model": "ut:item/default/layer4"
                 }
             },
             {
                 "threshold": 15,
                 "model": {
                     "type": "model",
-                    "model": "item/layer5"
+                    "model": "ut:item/default/layer5"
                 }
             },
             {
                 "threshold": 16,
                 "model": {
                     "type": "model",
-                    "model": "item/layer6"
+                    "model": "ut:item/default/layer6"
                 }
             },
             {
                 "threshold": 17,
                 "model": {
                     "type": "model",
-                    "model": "item/layer7"
+                    "model": "ut:item/default/layer7"
                 }
             },
             {
                 "threshold": 18,
                 "model": {
                     "type": "model",
-                    "model": "item/layer8"
+                    "model": "ut:item/default/layer8"
                 }
             },
             {
                 "threshold": 19,
                 "model": {
                     "type": "model",
-                    "model": "item/layer9"
+                    "model": "ut:item/default/layer9"
                 }
             },
             {
                 "threshold": 20,
                 "model": {
                     "type": "model",
-                    "model": "item/layer10"
+                    "model": "ut:item/default/layer10"
                 }
             },
             {
                 "threshold": 21,
                 "model": {
                     "type": "model",
-                    "model": "item/flat11"
+                    "model": "ut:hud/flat11"
                 }
             },
             {
                 "threshold": 24,
                 "model": {
                     "type": "model",
-                    "model": "item/layer24"
+                    "model": "ut:item/default/layer24"
                 }
             },
             {
                 "threshold": 25,
                 "model": {
                     "type": "model",
-                    "model": "item/layer25"
+                    "model": "ut:item/default/layer25"
                 }
             },
             {
                 "threshold": 26,
                 "model": {
                     "type": "model",
-                    "model": "item/layer26"
+                    "model": "ut:item/default/layer26"
                 }
             },
             {
                 "threshold": 27,
                 "model": {
                     "type": "model",
-                    "model": "item/layer27"
+                    "model": "ut:item/default/layer27"
                 }
             }
         ]

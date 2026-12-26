@@ -4,14 +4,35 @@
         "property": "custom_model_data",
         "fallback": {
             "type": "model",
-            "model": "item/cod"
+            "model": "ut:piranha"
         },
         "entries": [
             {
                 "threshold": 1,
                 "model": {
                     "type": "model",
-                    "model": "item/cod1"
+                    "model": "ut:item/button/select"
+                }
+            },
+            {
+                "threshold": 2,
+                "model": {
+                    "type": "model",
+                    "model": "ut:item/button/up"
+                }
+            },
+            {
+                "threshold": 3,
+                "model": {
+                    "type": "model",
+                    "model": "ut:item/button/down"
+                }
+            },
+            {
+                "threshold": 4,
+                "model": {
+                    "type": "model",
+                    "model": "ut:item/button/left"
                 }
             }
         ]

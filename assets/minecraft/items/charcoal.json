@@ -4,14 +4,28 @@
         "property": "custom_model_data",
         "fallback": {
             "type": "model",
-            "model": "item/charcoal"
+            "model": "ut:item/button/green"
         },
         "entries": [
             {
                 "threshold": 1,
                 "model": {
                     "type": "model",
-                    "model": "item/lobby_button_blue"
+                    "model": "ut:item/button/blue"
+                }
+            },
+            {
+                "threshold": 2,
+                "model": {
+                    "type": "model",
+                    "model": "ut:item/button/spec"
+                }
+            },
+            {
+                "threshold": 3,
+                "model": {
+                    "type": "model",
+                    "model": "ut:item/button/mod_spec"
                 }
             }
         ]

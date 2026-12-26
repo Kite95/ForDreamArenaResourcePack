@@ -1,0 +1,6 @@
+{
+	"parent": "block/team_carpet",
+	"textures": {
+		"wool": "move/dark_aqua_wool"
+	}
+}

@@ -4,14 +4,14 @@
         "property": "custom_model_data",
         "fallback": {
             "type": "model",
-            "model": "item/nether_wart"
+            "model": "ut:item/move/character/chara/dash"
         },
         "entries": [
             {
                 "threshold": 1,
                 "model": {
                     "type": "model",
-                    "model": "item/nether_wart1"
+                    "model": "ut:trash"
                 }
             }
         ]

@@ -1,6 +1,6 @@
 {
 	"credit": "Made with Blockbench",
-	"parent": "item/lobby_button_face",
+	"parent": "ut:item/button/face",
 	"textures": {
 		"0": "move/setting_menu",
 		"1": "move/vip_setting",

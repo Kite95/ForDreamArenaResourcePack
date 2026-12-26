@@ -44,7 +44,8 @@
 				"\uFD01\uFD02",
 				"\uFD11\uFD12"
 			]
-		},{
+		},
+        {
 			"type": "bitmap",
 			"file": "minecraft:misc/effects_old.png",
 			"ascent": -43,
@@ -70,6 +71,15 @@
             "height": 15,
             "chars": [
                 "\uF100"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:font/actionbar_b.png",
+            "ascent": 11,
+            "height": 15,
+            "chars": [
+                "\uF105\uF106"
             ]
         },
         {
@@ -178,6 +188,78 @@
             "height": 15,
             "chars": [
                 "\uF124"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:font/action_tm.png",
+            "ascent": 11,
+            "height": 14,
+            "chars": [
+                "\uF131"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:font/action_sc.png",
+            "ascent": 11,
+            "height": 14,
+            "chars": [
+                "\uF132"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:font/action_br.png",
+            "ascent": 11,
+            "height": 14,
+            "chars": [
+                "\uF133"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:font/action_tm_t.png",
+            "ascent": 11,
+            "height": 14,
+            "chars": [
+                "\uF141"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:font/action_br_t.png",
+            "ascent": 11,
+            "height": 14,
+            "chars": [
+                "\uF143"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:font/action_tm_e.png",
+            "ascent": 11,
+            "height": 15,
+            "chars": [
+                "\uF151"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:font/action_sc_e.png",
+            "ascent": 11,
+            "height": 15,
+            "chars": [
+                "\uF152"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:font/action_br_e.png",
+            "ascent": 11,
+            "height": 15,
+            "chars": [
+                "\uF153"
             ]
         },
         {

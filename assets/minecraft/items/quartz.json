@@ -4,35 +4,35 @@
         "property": "custom_model_data",
         "fallback": {
             "type": "model",
-            "model": "item/quartz"
+            "model": "ut:item/tobyfox/main"
         },
         "entries": [
             {
                 "threshold": 1,
                 "model": {
                     "type": "model",
-                    "model": "item/annoying_dog"
+                    "model": "ut:item/tobyfox/annoying_dog"
                 }
             },
             {
                 "threshold": 2,
                 "model": {
                     "type": "model",
-                    "model": "item/annoying_dog_bomb"
+                    "model": "ut:item/tobyfox/annoying_dog_bomb"
                 }
             },
             {
                 "threshold": 3,
                 "model": {
                     "type": "model",
-                    "model": "item/annoying_dog_bomb_tick"
+                    "model": "ut:item/tobyfox/annoying_dog_bomb_tick"
                 }
             },
             {
                 "threshold": 4,
                 "model": {
                     "type": "model",
-                    "model": "item/annoying_dog_bomb_fasttick"
+                    "model": "ut:item/tobyfox/annoying_dog_bomb_fasttick"
                 }
             }
         ]
