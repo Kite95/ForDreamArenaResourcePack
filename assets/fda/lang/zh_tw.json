@@ -1,5 +1,8 @@
 {
-	"fda.pack.v0_0_5": "",
+	"fda.pack.v0_0_6": "",
+	"fda.pack.version": "v0.0.6",
+	"fda.pack.data": "資料包版本：%1$s",
+	"fda.pack.resource": "材質包版本：%1$s",
 
 	"stat.vote.yes": "已加入投票",
 	"stat.vote.no": "未加入投票",
@@ -173,7 +176,6 @@
 	"cht.chaos.test.pause": "已暫停事件計時！",
 	"cht.chaos.test.resume": "已恢復事件計時！",
 	"cht.chaos.test.time.set": "已將事件剩餘時間設為%1$s！",
-	"cht.chaos.test.seconds": "%1$s秒",
 	"cht.chaos.test.roll": "正在抽取事件…",
 	"cht.chaos.test.info": "目前事件：%1$s",
 	"cht.chaos.test.info.event": "%1$s(%2$s)",
@@ -183,6 +185,8 @@
 	"cht.chaos.test.count.invalid": "抽取數量必須是§e正整數§f。",
 	"cht.chaos.test.time.invalid": "請用§e正整數§f設定剩餘秒數。",
 	"cht.chaos.soon": "隨機事件將在5秒後開始抽取！",
+	"cht.chaos.ending": "本輪事件將在%1$s後結束！",
+	"cht.chaos.seconds": "%1$s秒",
 	"cht.chaos.none": "真是可惜，什麼事都沒有發生...",
 	"cht.chaos.drawn": "發生的事件：%s",
 	"cht.chaos.drawn.1": "發生的第一事件：%s",
@@ -197,6 +201,7 @@
 	"cht.chaos.boss.who": "%s成為了BOSS！",
 	"cht.chaos.scale.same": "哇噢，你的體型正好沒有發生變化！",
 	"cht.chaos.dog": "你成功捕獲了一隻狗狗！你感覺自己變得更強、更快了！",
+	"cht.chaos.hotdog": "你頭上的狗狗消失了！",
 
 	"gamemode.8": "混沌模式",
 	"gamemode.8.dsc": "在混亂中活到最後！",
@@ -277,9 +282,12 @@
 	"chaos.event.12": "靈魂雨",
 	"chaos.event.12.sub": "天上掉靈魂啦！",
 	"chaos.event.12.d": "各色靈魂將從天而降，落地時有20%的機率直接碎裂。趁進度圈填滿前靠近靈魂，就能撿起它！",
-	"chaos.event.13": "導彈狂歡",
-	"chaos.event.13.sub": "越多越好！",
-	"chaos.event.13.d": "成群的導彈盤旋而下，交叉俯衝後向四周散開！",
+	"chaos.event.13": "重力改變",
+	"chaos.event.13.sub": "腳下有點不對勁！",
+	"chaos.event.13.d": "所有玩家的重力每10秒隨機改變一次，連續兩次不會相同！",
+	"chaos.event.14": "燙手狗狗",
+	"chaos.event.14.sub": "快把牠傳出去！",
+	"chaos.event.14.d": "隨機一名玩家頭上會出現一隻狗狗，10秒後爆炸！近戰擊中敵人就能把牠傳給對方，倒數不會重設。",
 
 	"ttl.chaos.roll": "接下來會發生：",
 

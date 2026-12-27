@@ -1,5 +1,8 @@
 {
-	"fda.pack.v0_0_5": "",
+	"fda.pack.v0_0_6": "",
+	"fda.pack.version": "v0.0.6",
+	"fda.pack.data": "Data pack version: %1$s",
+	"fda.pack.resource": "Resource pack version: %1$s",
 
 	"stat.vote.yes": "Joined the vote",
 	"stat.vote.no": "Not in the vote",
@@ -173,7 +176,6 @@
 	"cht.chaos.test.pause": "Event timer paused!",
 	"cht.chaos.test.resume": "Event timer resumed!",
 	"cht.chaos.test.time.set": "Remaining event time set to %1$s!",
-	"cht.chaos.test.seconds": "%1$ss",
 	"cht.chaos.test.roll": "Drawing events…",
 	"cht.chaos.test.info": "Active events: %1$s",
 	"cht.chaos.test.info.event": "%1$s (%2$s)",
@@ -183,6 +185,8 @@
 	"cht.chaos.test.count.invalid": "Enter a §epositive whole number§f of events.",
 	"cht.chaos.test.time.invalid": "Set the remaining seconds to a §epositive whole number§f.",
 	"cht.chaos.soon": "The next random event draw starts in 5 seconds!",
+	"cht.chaos.ending": "This event round ends in %1$s!",
+	"cht.chaos.seconds": "%1$ss",
 	"cht.chaos.none": "Too bad, nothing happened...",
 	"cht.chaos.drawn": "Event: %s",
 	"cht.chaos.drawn.1": "First event: %s",
@@ -197,6 +201,7 @@
 	"cht.chaos.boss.who": "%s became the BOSS!",
 	"cht.chaos.scale.same": "Whoa, your size didn't change at all!",
 	"cht.chaos.dog": "You captured a DOG! You feel stronger and faster!",
+	"cht.chaos.hotdog": "The dog on your head disappeared!",
 
 	"gamemode.8": "CHAOS",
 	"gamemode.8.dsc": "be the last standing in the chaos!",
@@ -277,9 +282,12 @@
 	"chaos.event.12": "Soul Rain",
 	"chaos.event.12.sub": "It’s raining SOULs!",
 	"chaos.event.12.d": "Colorful SOULs rain down! Each has a 20% chance to shatter on landing. Get close before the ring fills to pick one up!",
-	"chaos.event.13": "Missile Mayhem",
-	"chaos.event.13.sub": "The more, the merrier!",
-	"chaos.event.13.d": "Missiles spiral down in groups, dive past each other and fan out in all directions!",
+	"chaos.event.13": "Gravity Shift",
+	"chaos.event.13.sub": "Something feels off underfoot!",
+	"chaos.event.13.d": "Gravity changes at random for everyone every 10 seconds. You never get the same gravity twice in a row!",
+	"chaos.event.14": "Hot Dog",
+	"chaos.event.14.sub": "Pass it on, quick!",
+	"chaos.event.14.d": "A dog appears on a random player's head and explodes after 10 seconds! Hit an enemy in melee to pass it on. The timer keeps ticking!",
 
 	"ttl.chaos.roll": "Next up:",
 
